@@ -1,0 +1,29 @@
+# Godot 4.x
+.godot/
+.import/
+
+# Export settings
+export.cfg
+export_presets.cfg
+
+# Mono (C#)
+.mono/
+data_*/
+mono_crash*.json
+
+# OS-specific
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Misc
+logs/
+*.translation
