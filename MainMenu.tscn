@@ -40,32 +40,36 @@ text = "Memories: A tale of Two"
 horizontal_alignment = 1
 
 [node name="Botones" type="VBoxContainer" parent="Centro/Contenido"]
+auto_translate_mode = 1
 layout_mode = 2
 theme_override_constants/separation = 12
 
 [node name="IniciarPartida" type="Button" parent="Centro/Contenido/Botones"]
+auto_translate_mode = 1
 custom_minimum_size = Vector2(340, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "Iniciar Partida"
+text = "PLAY"
+language = "es"
 
 [node name="CargarPartida" type="Button" parent="Centro/Contenido/Botones"]
 custom_minimum_size = Vector2(340, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "Cargar Partida"
+text = "LOAD_PLAY"
+language = "es"
 
 [node name="Ajustes" type="Button" parent="Centro/Contenido/Botones"]
 custom_minimum_size = Vector2(340, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "Ajustes"
+text = "SETTINGS"
 
 [node name="SalirDelJuego" type="Button" parent="Centro/Contenido/Botones"]
 custom_minimum_size = Vector2(340, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
-text = "Salir del Juego"
+text = "EXIT"
 
 [node name="Aviso" type="Label" parent="Centro/Contenido"]
 visible = false
