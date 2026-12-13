@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bcptfegsxnpq7" path="res://assets/sprites/pj/Sprite-0004-Sheet.png" id="5_hxnwp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sd7qg"]
-size = Vector2(29, 55)
+size = Vector2(16, 12.6667)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_c755c"]
 atlas = ExtResource("2_rv6jh")
@@ -129,12 +129,15 @@ animations = [{
 }]
 
 [node name="player" type="CharacterBody2D"]
+scale = Vector2(3, 3)
 script = ExtResource("1_sul6x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-1.5, -0.5)
+position = Vector2(0.333333, 10.3333)
 shape = SubResource("RectangleShape2D_sd7qg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_qihul")
 animation = &"idle"
+
+[node name="Camera2D" type="Camera2D" parent="."]
