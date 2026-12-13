@@ -1,4 +1,4 @@
-# Godot 4.x
+﻿# Godot 4.x
 .godot/
 .import/
 
@@ -27,3 +27,6 @@ Desktop.ini
 # Misc
 logs/
 *.translation
+
+# Android export
+/android/

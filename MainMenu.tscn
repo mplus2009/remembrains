@@ -1,0 +1,80 @@
+[gd_scene load_steps=2 format=3 uid="uid://drng3b8v3haab"]
+
+[ext_resource type="Script" uid="uid://d0y4pgaefs2fl" path="res://assets/scripts/ui/main_menu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Fondo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0784314, 0.0862745, 0.113725, 1)
+
+[node name="Centro" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Contenido" type="VBoxContainer" parent="Centro"]
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="Titulo" type="Label" parent="Centro/Contenido"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94902, 0.929412, 0.886275, 1)
+theme_override_font_sizes/font_size = 52
+text = "Memories: A tale of Two"
+horizontal_alignment = 1
+
+[node name="Botones" type="VBoxContainer" parent="Centro/Contenido"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="IniciarPartida" type="Button" parent="Centro/Contenido/Botones"]
+custom_minimum_size = Vector2(340, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Iniciar Partida"
+
+[node name="CargarPartida" type="Button" parent="Centro/Contenido/Botones"]
+custom_minimum_size = Vector2(340, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Cargar Partida"
+
+[node name="Ajustes" type="Button" parent="Centro/Contenido/Botones"]
+custom_minimum_size = Vector2(340, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Ajustes"
+
+[node name="SalirDelJuego" type="Button" parent="Centro/Contenido/Botones"]
+custom_minimum_size = Vector2(340, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Salir del Juego"
+
+[node name="Aviso" type="Label" parent="Centro/Contenido"]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.643137, 0.67451, 0.752941, 1)
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Centro/Contenido/Botones/IniciarPartida" to="." method="_on_iniciar_partida_pressed"]
+[connection signal="pressed" from="Centro/Contenido/Botones/CargarPartida" to="." method="_on_cargar_partida_pressed"]
+[connection signal="pressed" from="Centro/Contenido/Botones/Ajustes" to="." method="_on_ajustes_pressed"]
+[connection signal="pressed" from="Centro/Contenido/Botones/SalirDelJuego" to="." method="_on_salir_pressed"]
