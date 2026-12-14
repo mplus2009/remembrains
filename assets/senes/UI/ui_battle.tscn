@@ -1,21 +1,22 @@
-[gd_scene load_steps=4 format=3 uid="uid://c318nawgfi7vj"]
+[gd_scene load_steps=6 format=3 uid="uid://c318nawgfi7vj"]
+
+[ext_resource type="Texture2D" uid="uid://itg5yu8ikgro" path="res://assets/sprites/guns_2d_prototype_asset_pack/Person-02.png" id="1_l7i40"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w7ndn"]
-size = Vector2(25.125, 33)
+size = Vector2(27.1875, 33)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l7i40"]
-size = Vector2(146, 35)
+size = Vector2(148, 35)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tj0ey"]
 size = Vector2(10, 32)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hq804"]
+size = Vector2(5, 34)
+
 [node name="ui_battle" type="Control"]
 layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 0
 
 [node name="backgroum" type="ColorRect" parent="."]
 layout_mode = 0
@@ -26,24 +27,33 @@ offset_bottom = 733.0
 color = Color(0.0431462, 0.0431462, 0.0431462, 1)
 
 [node name="dialogue" type="Control" parent="."]
+visible = false
+layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="ColorRect" type="ColorRect" parent="dialogue"]
 layout_mode = 0
-offset_left = 120.0
-offset_top = 434.0
-offset_right = 968.0
-offset_bottom = 647.0
-color = Color(0.111394, 0.111394, 0.111394, 1)
+offset_left = 135.0
+offset_top = 448.0
+offset_right = 949.0
+offset_bottom = 635.0
 
-[node name="ColorRect" type="ColorRect" parent="dialogue/ColorRect"]
+[node name="ColorRect2" type="ColorRect" parent="dialogue"]
 layout_mode = 0
-offset_left = 18.0
-offset_top = 18.0
-offset_right = 826.0
-offset_bottom = 197.0
+offset_left = 138.0
+offset_top = 452.0
+offset_right = 946.0
+offset_bottom = 631.0
+color = Color(0.0934901, 0.106185, 0.131578, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="dialogue"]
+layout_mode = 0
+offset_left = 148.0
+offset_top = 462.0
+offset_right = 935.0
+offset_bottom = 620.0
 color = Color(0.217697, 0.217697, 0.217697, 1)
 
 [node name="dialogue_txt" type="RichTextLabel" parent="dialogue"]
@@ -52,11 +62,15 @@ offset_left = 146.0
 offset_top = 464.0
 offset_right = 934.0
 offset_bottom = 616.0
+theme_override_font_sizes/normal_font_size = 25
+text = "El doctor Williams te a atrapado"
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(571, 328)
 
 [node name="buttons" type="Control" parent="."]
+auto_translate_mode = 1
+layout_mode = 3
 anchors_preset = 0
 offset_left = 977.0
 offset_top = 45.0
@@ -70,11 +84,10 @@ offset_bottom = 40.0
 
 [node name="ColorRect" type="ColorRect" parent="buttons/battle"]
 layout_mode = 0
-offset_left = -9.0
-offset_top = 48.0
+offset_left = -2.0
+offset_top = 53.0
 offset_right = 175.0
-offset_bottom = 122.0
-color = Color(0.106153, 0.106153, 0.106153, 1)
+offset_bottom = 117.0
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/battle"]
 layout_mode = 0
@@ -101,11 +114,10 @@ offset_bottom = 144.0
 
 [node name="ColorRect" type="ColorRect" parent="buttons/walk"]
 layout_mode = 0
-offset_left = -9.0
-offset_top = 48.0
+offset_left = -2.0
+offset_top = 53.0
 offset_right = 175.0
-offset_bottom = 122.0
-color = Color(0.106153, 0.106153, 0.106153, 1)
+offset_bottom = 117.0
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/walk"]
 layout_mode = 0
@@ -132,11 +144,10 @@ offset_bottom = 248.0
 
 [node name="ColorRect" type="ColorRect" parent="buttons/invntary"]
 layout_mode = 0
-offset_left = -9.0
-offset_top = 48.0
+offset_left = -2.0
+offset_top = 53.0
 offset_right = 175.0
-offset_bottom = 122.0
-color = Color(0.106153, 0.106153, 0.106153, 1)
+offset_bottom = 117.0
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/invntary"]
 layout_mode = 0
@@ -155,19 +166,20 @@ button_mask = 0
 text = "INVENTARY"
 
 [node name="bar_probavilidad" type="Control" parent="."]
+layout_mode = 3
 anchors_preset = 0
 offset_left = 159.0
 offset_top = 503.0
 offset_right = 930.0
 offset_bottom = 558.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad"]
+[node name="backgroum2" type="ColorRect" parent="bar_probavilidad"]
 layout_mode = 0
 offset_right = 772.0
 offset_bottom = 50.0
 color = Color(0.138691, 0.138691, 0.138691, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad"]
+[node name="backgroum" type="ColorRect" parent="bar_probavilidad"]
 layout_mode = 0
 offset_left = 13.0
 offset_top = 8.0
@@ -175,12 +187,18 @@ offset_right = 762.0
 offset_bottom = 42.0
 color = Color(0.397031, 0.397031, 0.397031, 1)
 
-[node name="fallos" type="Control" parent="bar_probavilidad"]
+[node name="zones" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="fallos" type="Control" parent="bar_probavilidad/zones"]
 anchors_preset = 0
 offset_right = 771.0
 offset_bottom = 45.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/fallos"]
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/zones/fallos"]
 layout_mode = 0
 offset_left = 13.0
 offset_top = 8.0
@@ -188,7 +206,7 @@ offset_right = 59.0
 offset_bottom = 42.0
 color = Color(0.294164, 0.294164, 0.294164, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/fallos"]
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/zones/fallos"]
 layout_mode = 0
 offset_left = 717.0
 offset_top = 8.0
@@ -196,23 +214,23 @@ offset_right = 763.0
 offset_bottom = 42.0
 color = Color(0.294164, 0.294164, 0.294164, 1)
 
-[node name="Area2D" type="Area2D" parent="bar_probavilidad/fallos"]
+[node name="fallo_zone" type="Area2D" parent="bar_probavilidad/zones/fallos"]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/fallos/Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/zones/fallos/fallo_zone"]
 position = Vector2(40.25, 24.5)
 shape = SubResource("RectangleShape2D_w7ndn")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/fallos/Area2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/zones/fallos/fallo_zone"]
 position = Vector2(737.625, 24.5)
 shape = SubResource("RectangleShape2D_w7ndn")
 
-[node name="bajo" type="Control" parent="bar_probavilidad"]
+[node name="bajo" type="Control" parent="bar_probavilidad/zones"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 771.0
 offset_bottom = 45.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/bajo"]
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/zones/bajo"]
 layout_mode = 0
 offset_left = 61.0
 offset_top = 8.0
@@ -220,30 +238,31 @@ offset_right = 210.0
 offset_bottom = 42.0
 color = Color(0.371671, 0.00796736, 0.00441864, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/bajo"]
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/zones/bajo"]
+layout_mode = 0
 offset_left = 567.0
 offset_top = 8.0
 offset_right = 716.0
 offset_bottom = 42.0
 color = Color(0.371671, 0.00796736, 0.00441864, 1)
 
-[node name="Area2D" type="Area2D" parent="bar_probavilidad/bajo"]
+[node name="bajo_zone" type="Area2D" parent="bar_probavilidad/zones/bajo"]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/bajo/Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/zones/bajo/bajo_zone"]
 position = Vector2(135, 25.5)
 shape = SubResource("RectangleShape2D_l7i40")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/bajo/Area2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/zones/bajo/bajo_zone"]
 position = Vector2(641, 25.5)
 shape = SubResource("RectangleShape2D_l7i40")
 
-[node name="medio" type="Control" parent="bar_probavilidad"]
+[node name="medio" type="Control" parent="bar_probavilidad/zones"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 771.0
 offset_bottom = 45.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/medio"]
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/zones/medio"]
 layout_mode = 0
 offset_left = 208.0
 offset_top = 8.0
@@ -251,30 +270,31 @@ offset_right = 357.0
 offset_bottom = 42.0
 color = Color(0.944499, 0.616843, 0, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/medio"]
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/zones/medio"]
+layout_mode = 0
 offset_left = 415.0
 offset_top = 8.0
-offset_right = 564.0
+offset_right = 567.0
 offset_bottom = 42.0
 color = Color(0.945098, 0.615686, 0, 1)
 
-[node name="Area2D" type="Area2D" parent="bar_probavilidad/medio"]
+[node name="medio_zone" type="Area2D" parent="bar_probavilidad/zones/medio"]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/medio/Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/zones/medio/medio_zone"]
 position = Vector2(283, 25.5)
 shape = SubResource("RectangleShape2D_l7i40")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/medio/Area2D"]
-position = Vector2(489, 25.5)
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/zones/medio/medio_zone"]
+position = Vector2(492, 25.5)
 shape = SubResource("RectangleShape2D_l7i40")
 
-[node name="alto" type="Control" parent="bar_probavilidad"]
+[node name="alto" type="Control" parent="bar_probavilidad/zones"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 771.0
 offset_bottom = 45.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/alto"]
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/zones/alto"]
 layout_mode = 0
 offset_left = 357.0
 offset_top = 8.0
@@ -282,40 +302,98 @@ offset_right = 382.0
 offset_bottom = 42.0
 color = Color(0.174277, 0.339422, 0.176064, 1)
 
-[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/alto"]
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/zones/alto"]
 layout_mode = 0
-offset_left = 392.0
+offset_left = 390.0
 offset_top = 8.0
 offset_right = 416.0
 offset_bottom = 42.0
 color = Color(0.172549, 0.337255, 0.176471, 1)
 
-[node name="Area2D" type="Area2D" parent="bar_probavilidad/alto"]
+[node name="alto_zone" type="Area2D" parent="bar_probavilidad/zones/alto"]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/alto/Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/zones/alto/alto_zone"]
 position = Vector2(369.438, 24.5)
 shape = SubResource("RectangleShape2D_w7ndn")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/alto/Area2D"]
-position = Vector2(404.625, 24.5)
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/zones/alto/alto_zone"]
+position = Vector2(403.594, 24.5)
 shape = SubResource("RectangleShape2D_w7ndn")
 
-[node name="critico" type="Control" parent="bar_probavilidad"]
+[node name="critico" type="Control" parent="bar_probavilidad/zones"]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 771.0
 offset_bottom = 45.0
 
-[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/critico"]
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/zones/critico"]
 layout_mode = 0
-offset_left = 382.0
+offset_left = 380.0
 offset_top = 8.0
-offset_right = 392.0
+offset_right = 390.0
 offset_bottom = 42.0
 color = Color(0.0736686, 0.166838, 0.0747026, 1)
 
-[node name="Area2D" type="Area2D" parent="bar_probavilidad/critico"]
+[node name="critico_zone" type="Area2D" parent="bar_probavilidad/zones/critico"]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/critico/Area2D"]
-position = Vector2(387, 25)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/zones/critico/critico_zone"]
+position = Vector2(385, 25)
 shape = SubResource("RectangleShape2D_tj0ey")
+
+[node name="line" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/line"]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 8.0
+offset_right = 19.0
+offset_bottom = 42.0
+
+[node name="linea" type="Area2D" parent="bar_probavilidad/line"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/line/linea"]
+position = Vector2(16.5, 25)
+shape = SubResource("RectangleShape2D_hq804")
+
+[node name="area_enemy" type="Node2D" parent="."]
+position = Vector2(145, 32)
+
+[node name="fondo" type="Node2D" parent="area_enemy"]
+
+[node name="ColorRect" type="ColorRect" parent="area_enemy/fondo"]
+offset_right = 788.0
+offset_bottom = 341.0
+
+[node name="ColorRect2" type="ColorRect" parent="area_enemy/fondo"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 782.0
+offset_bottom = 335.0
+color = Color(0.0431373, 0.0431373, 0.0431373, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="area_enemy/fondo"]
+position = Vector2(19, 14)
+
+[node name="player" type="Node2D" parent="area_enemy"]
+position = Vector2(71, 244)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="area_enemy/player"]
+
+[node name="Sprite2D" type="Sprite2D" parent="area_enemy/player"]
+position = Vector2(0, 25)
+texture = ExtResource("1_l7i40")
+
+[node name="enemy" type="Node2D" parent="area_enemy"]
+position = Vector2(71, 244)
+
+[node name="enemy_animated" type="AnimatedSprite2D" parent="area_enemy/enemy"]
+
+[node name="Sprite2D" type="Sprite2D" parent="area_enemy/enemy"]
+position = Vector2(631, 24)
+texture = ExtResource("1_l7i40")
+
+[node name="armor_particle" type="AnimatedSprite2D" parent="area_enemy/enemy"]

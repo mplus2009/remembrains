@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cpgr8jywxmf8p"
+
+[deps]
+
+files=["res://assets/lang/UI.es.translation"]
+
+source_file="res://assets/lang/UI.csv"
+dest_files=["res://assets/lang/UI.es.translation"]
+
+[params]
+
+compress=true
+delimiter=0

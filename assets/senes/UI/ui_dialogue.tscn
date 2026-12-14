@@ -31,6 +31,7 @@ offset_bottom = 181.0
 color = Color(0.107775, 0.107775, 0.107775, 1)
 
 [node name="ColorRect" type="ColorRect" parent="buttons/btn1/ColorRect"]
+layout_mode = 0
 offset_left = 4.0
 offset_top = 5.0
 offset_right = 38.0
@@ -38,6 +39,7 @@ offset_bottom = 77.0
 color = Color(0.222051, 0.222051, 0.222051, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn1"]
+layout_mode = 0
 offset_left = -13.0
 offset_top = 41.0
 offset_right = 58.0
@@ -45,6 +47,7 @@ offset_bottom = 113.0
 color = Color(0.105882, 0.105882, 0.105882, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn1/ColorRect2"]
+layout_mode = 0
 offset_left = 3.0
 offset_top = 4.0
 offset_right = 68.0
@@ -77,6 +80,7 @@ offset_bottom = 181.0
 color = Color(0.107775, 0.107775, 0.107775, 1)
 
 [node name="ColorRect" type="ColorRect" parent="buttons/btn2/ColorRect"]
+layout_mode = 0
 offset_left = 4.0
 offset_top = 5.0
 offset_right = 38.0
@@ -84,6 +88,7 @@ offset_bottom = 77.0
 color = Color(0.222051, 0.222051, 0.222051, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn2"]
+layout_mode = 0
 offset_left = -13.0
 offset_top = 41.0
 offset_right = 58.0
@@ -91,6 +96,7 @@ offset_bottom = 113.0
 color = Color(0.105882, 0.105882, 0.105882, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn2/ColorRect2"]
+layout_mode = 0
 offset_left = 3.0
 offset_top = 4.0
 offset_right = 68.0
@@ -123,6 +129,7 @@ offset_bottom = 181.0
 color = Color(0.107775, 0.107775, 0.107775, 1)
 
 [node name="ColorRect" type="ColorRect" parent="buttons/btn3/ColorRect"]
+layout_mode = 0
 offset_left = 4.0
 offset_top = 5.0
 offset_right = 38.0
@@ -130,6 +137,7 @@ offset_bottom = 77.0
 color = Color(0.222051, 0.222051, 0.222051, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn3"]
+layout_mode = 0
 offset_left = -13.0
 offset_top = 41.0
 offset_right = 58.0
@@ -137,6 +145,7 @@ offset_bottom = 113.0
 color = Color(0.105882, 0.105882, 0.105882, 1)
 
 [node name="ColorRect2" type="ColorRect" parent="buttons/btn3/ColorRect2"]
+layout_mode = 0
 offset_left = 3.0
 offset_top = 4.0
 offset_right = 68.0

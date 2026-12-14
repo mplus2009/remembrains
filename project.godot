@@ -15,6 +15,10 @@ run/main_scene="res://MainMenu.tscn"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Autoload="*res://assets/scripts/autoloads/AUTOLOAD.gd"
+
 [display]
 
 window/size/mode=2
@@ -69,7 +73,7 @@ ui_speed={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://assets/lang/lang.es.translation")
+locale/translations=PackedStringArray("res://assets/lang/UI.es.translation")
 
 [rendering]
 

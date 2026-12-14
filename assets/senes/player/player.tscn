@@ -146,6 +146,7 @@ animation = &"idle"
 position = Vector2(0.333333, 6.66667)
 
 [node name="ui_interface" parent="Camera2D" instance=ExtResource("6_x8in2")]
+visible = false
 offset_left = -233.667
 offset_top = -209.667
 offset_right = -233.667
@@ -153,6 +154,7 @@ offset_bottom = -209.667
 pivot_offset = Vector2(70, 192.667)
 
 [node name="ui_dialogue" parent="Camera2D" instance=ExtResource("7_ytk6m")]
+visible = false
 offset_left = -169.333
 offset_top = -85.0
 offset_right = -169.333
