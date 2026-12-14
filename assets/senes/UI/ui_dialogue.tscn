@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://mdetw405l3ou"]
+
+[node name="ui_dialogue" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_horizontal_guides_ = [347.0]
+
+[node name="buttons" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 258.0
+offset_top = 251.0
+offset_right = 864.0
+offset_bottom = 536.0
+
+[node name="btn1" type="Control" parent="buttons"]
+anchors_preset = 0
+offset_left = -2.0
+offset_top = 55.0
+offset_right = 214.0
+offset_bottom = 233.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn1"]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 42.0
+offset_bottom = 181.0
+color = Color(0.107775, 0.107775, 0.107775, 1)
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn1/ColorRect"]
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 38.0
+offset_bottom = 77.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn1"]
+offset_left = -13.0
+offset_top = 41.0
+offset_right = 58.0
+offset_bottom = 113.0
+color = Color(0.105882, 0.105882, 0.105882, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn1/ColorRect2"]
+offset_left = 3.0
+offset_top = 4.0
+offset_right = 68.0
+offset_bottom = 69.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="btn1_txt" type="RichTextLabel" parent="buttons/btn1"]
+layout_mode = 0
+offset_left = -12.0
+offset_top = 44.0
+offset_right = 55.0
+offset_bottom = 108.0
+text = "SI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btn2" type="Control" parent="buttons"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 283.0
+offset_top = 55.0
+offset_right = 499.0
+offset_bottom = 233.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn2"]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 42.0
+offset_bottom = 181.0
+color = Color(0.107775, 0.107775, 0.107775, 1)
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn2/ColorRect"]
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 38.0
+offset_bottom = 77.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn2"]
+offset_left = -13.0
+offset_top = 41.0
+offset_right = 58.0
+offset_bottom = 113.0
+color = Color(0.105882, 0.105882, 0.105882, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn2/ColorRect2"]
+offset_left = 3.0
+offset_top = 4.0
+offset_right = 68.0
+offset_bottom = 69.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="btn2_txt" type="RichTextLabel" parent="buttons/btn2"]
+layout_mode = 0
+offset_left = -12.0
+offset_top = 44.0
+offset_right = 55.0
+offset_bottom = 108.0
+text = "tal vez"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="btn3" type="Control" parent="buttons"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 587.0
+offset_top = 55.0
+offset_right = 803.0
+offset_bottom = 233.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn3"]
+layout_mode = 0
+offset_top = 105.0
+offset_right = 42.0
+offset_bottom = 181.0
+color = Color(0.107775, 0.107775, 0.107775, 1)
+
+[node name="ColorRect" type="ColorRect" parent="buttons/btn3/ColorRect"]
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 38.0
+offset_bottom = 77.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn3"]
+offset_left = -13.0
+offset_top = 41.0
+offset_right = 58.0
+offset_bottom = 113.0
+color = Color(0.105882, 0.105882, 0.105882, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/btn3/ColorRect2"]
+offset_left = 3.0
+offset_top = 4.0
+offset_right = 68.0
+offset_bottom = 69.0
+color = Color(0.222051, 0.222051, 0.222051, 1)
+
+[node name="btn2_txt" type="RichTextLabel" parent="buttons/btn3"]
+layout_mode = 0
+offset_left = -12.0
+offset_top = 44.0
+offset_right = 55.0
+offset_bottom = 108.0
+text = "No"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="zone_dialogue" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="backgroum" type="ColorRect" parent="zone_dialogue"]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 443.0
+offset_right = 927.0
+offset_bottom = 645.0
+color = Color(0.144793, 0.144793, 0.144793, 1)
+
+[node name="backgroum2" type="ColorRect" parent="zone_dialogue"]
+layout_mode = 0
+offset_left = 224.0
+offset_top = 473.0
+offset_right = 910.0
+offset_bottom = 645.0
+color = Color(0.175235, 0.175235, 0.175235, 1)
+
+[node name="text" type="RichTextLabel" parent="zone_dialogue"]
+auto_translate_mode = 1
+layout_mode = 0
+offset_left = 233.0
+offset_top = 478.0
+offset_right = 904.0
+offset_bottom = 640.0
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "Mike"
+scroll_active = false

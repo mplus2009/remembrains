@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://ujoxgqv1xk7m"]
+
+[node name="ui_interface" type="Control"]
+modulate = Color(1, 1, 1, 0.666667)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 130.0
+offset_right = 10.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.3, 0.3)
+metadata/_edit_vertical_guides_ = [160.0, 77.0]
+
+[node name="misions" type="Control" parent="."]
+anchors_preset = 0
+offset_left = -20.0
+offset_top = 77.0
+offset_right = 182.0
+offset_bottom = 286.0
+
+[node name="ColorRect" type="ColorRect" parent="misions"]
+layout_mode = 0
+offset_right = 202.0
+offset_bottom = 246.0
+color = Color(0.191818, 0.191818, 0.191818, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="misions"]
+offset_right = 202.0
+offset_bottom = 43.0
+color = Color(0.134298, 0.134298, 0.134298, 1)
+
+[node name="Label" type="Label" parent="misions"]
+auto_translate_mode = 1
+layout_mode = 0
+offset_right = 202.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(0.913725, 1, 0, 1)
+text = "MISIONS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="misions_texts" type="Control" parent="misions"]
+anchors_preset = 0
+offset_top = 44.0
+offset_right = 201.0
+offset_bottom = 222.0
+
+[node name="mision_1" type="Control" parent="misions/misions_texts"]
+anchors_preset = 0
+offset_left = 12.0
+offset_top = -5.0
+offset_right = 208.0
+offset_bottom = 49.0
+
+[node name="mision_1" type="RichTextLabel" parent="misions/misions_texts/mision_1"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 178.0
+offset_bottom = 48.0
+theme_override_font_sizes/normal_font_size = 15
+text = "Mision 1"
+scroll_active = false
+
+[node name="mision_2" type="Control" parent="misions/misions_texts"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 12.0
+offset_top = 71.0
+offset_right = 208.0
+offset_bottom = 125.0
+
+[node name="mision_2" type="RichTextLabel" parent="misions/misions_texts/mision_2"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 181.0
+offset_bottom = 48.0
+theme_override_font_sizes/normal_font_size = 15
+text = "Mision 1"
+scroll_active = false
+
+[node name="mision_3" type="Control" parent="misions/misions_texts"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 12.0
+offset_top = 133.667
+offset_right = 208.0
+offset_bottom = 187.667
+
+[node name="mision_3" type="RichTextLabel" parent="misions/misions_texts/mision_3"]
+layout_mode = 0
+offset_top = 3.0
+offset_right = 181.0
+offset_bottom = 48.0
+theme_override_font_sizes/normal_font_size = 15
+text = "Mision 1"
+scroll_active = false
+
+[node name="bordes" type="Control" parent="misions/misions_texts"]
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 18.0
+offset_right = 191.0
+offset_bottom = 154.0
+
+[node name="borde1" type="ColorRect" parent="misions/misions_texts/bordes"]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 43.3333
+offset_right = 135.0
+offset_bottom = 45.3333
+color = Color(0, 0, 0, 1)
+
+[node name="borde2" type="ColorRect" parent="misions/misions_texts/bordes"]
+offset_left = 53.0
+offset_top = 111.333
+offset_right = 134.0
+offset_bottom = 113.333
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="misions"]
+offset_left = 192.0
+offset_top = 42.0
+offset_right = 202.0
+offset_bottom = 246.0
+color = Color(0.134298, 0.134298, 0.134298, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="misions"]
+offset_top = 42.0
+offset_right = 10.0
+offset_bottom = 243.0
+color = Color(0.134298, 0.134298, 0.134298, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="misions"]
+offset_top = 233.333
+offset_right = 201.0
+offset_bottom = 244.333
+color = Color(0.134298, 0.134298, 0.134298, 1)

@@ -1,10 +1,12 @@
-[gd_scene load_steps=21 format=3 uid="uid://cb2mkuijbaqpx"]
+[gd_scene load_steps=23 format=3 uid="uid://cb2mkuijbaqpx"]
 
 [ext_resource type="Script" uid="uid://cpgsixws4ouqc" path="res://assets/scripts/player/player.gd" id="1_sul6x"]
 [ext_resource type="Texture2D" uid="uid://dhshdvrlkkitm" path="res://assets/sprites/pj/Sprite-0002-Sheet.png" id="2_rv6jh"]
 [ext_resource type="Texture2D" uid="uid://bo1p0yu4a0yld" path="res://assets/sprites/pj/Sprite-0001-Sheet.png" id="3_x8in2"]
 [ext_resource type="Texture2D" uid="uid://dlkkqgeynmea6" path="res://assets/sprites/pj/Sprite-0003-Sheet.png" id="4_ytk6m"]
 [ext_resource type="Texture2D" uid="uid://bcptfegsxnpq7" path="res://assets/sprites/pj/Sprite-0004-Sheet.png" id="5_hxnwp"]
+[ext_resource type="PackedScene" uid="uid://ujoxgqv1xk7m" path="res://assets/senes/UI/ui_interface.tscn" id="6_x8in2"]
+[ext_resource type="PackedScene" uid="uid://mdetw405l3ou" path="res://assets/senes/UI/ui_dialogue.tscn" id="7_ytk6m"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sd7qg"]
 size = Vector2(16, 12.6667)
@@ -141,3 +143,18 @@ sprite_frames = SubResource("SpriteFrames_qihul")
 animation = &"idle"
 
 [node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(0.333333, 6.66667)
+
+[node name="ui_interface" parent="Camera2D" instance=ExtResource("6_x8in2")]
+offset_left = -233.667
+offset_top = -209.667
+offset_right = -233.667
+offset_bottom = -209.667
+pivot_offset = Vector2(70, 192.667)
+
+[node name="ui_dialogue" parent="Camera2D" instance=ExtResource("7_ytk6m")]
+offset_left = -169.333
+offset_top = -85.0
+offset_right = -169.333
+offset_bottom = -85.0
+scale = Vector2(0.3, 0.3)

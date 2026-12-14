@@ -1,0 +1,321 @@
+[gd_scene load_steps=4 format=3 uid="uid://c318nawgfi7vj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7ndn"]
+size = Vector2(25.125, 33)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l7i40"]
+size = Vector2(146, 35)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tj0ey"]
+size = Vector2(10, 32)
+
+[node name="ui_battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="backgroum" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = -32.0
+offset_top = -54.0
+offset_right = 1188.0
+offset_bottom = 733.0
+color = Color(0.0431462, 0.0431462, 0.0431462, 1)
+
+[node name="dialogue" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="dialogue"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 434.0
+offset_right = 968.0
+offset_bottom = 647.0
+color = Color(0.111394, 0.111394, 0.111394, 1)
+
+[node name="ColorRect" type="ColorRect" parent="dialogue/ColorRect"]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 826.0
+offset_bottom = 197.0
+color = Color(0.217697, 0.217697, 0.217697, 1)
+
+[node name="dialogue_txt" type="RichTextLabel" parent="dialogue"]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 464.0
+offset_right = 934.0
+offset_bottom = 616.0
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(571, 328)
+
+[node name="buttons" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 977.0
+offset_top = 45.0
+offset_right = 1143.0
+offset_bottom = 480.0
+
+[node name="battle" type="Control" parent="buttons"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle"]
+layout_mode = 0
+offset_left = -9.0
+offset_top = 48.0
+offset_right = 175.0
+offset_bottom = 122.0
+color = Color(0.106153, 0.106153, 0.106153, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle"]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 175.0
+offset_bottom = 115.0
+color = Color(0.197662, 0.197662, 0.197662, 1)
+
+[node name="battle_btn" type="Button" parent="buttons/battle"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 56.0
+offset_right = 173.0
+offset_bottom = 113.0
+button_mask = 0
+text = "BATTLE"
+
+[node name="walk" type="Control" parent="buttons"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 104.0
+offset_right = 40.0
+offset_bottom = 144.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/walk"]
+layout_mode = 0
+offset_left = -9.0
+offset_top = 48.0
+offset_right = 175.0
+offset_bottom = 122.0
+color = Color(0.106153, 0.106153, 0.106153, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/walk"]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 175.0
+offset_bottom = 115.0
+color = Color(0.197662, 0.197662, 0.197662, 1)
+
+[node name="walk_btn" type="Button" parent="buttons/walk"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 57.0
+offset_right = 173.0
+offset_bottom = 113.0
+button_mask = 0
+text = "WALK"
+
+[node name="invntary" type="Control" parent="buttons"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 208.0
+offset_right = 40.0
+offset_bottom = 248.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/invntary"]
+layout_mode = 0
+offset_left = -9.0
+offset_top = 48.0
+offset_right = 175.0
+offset_bottom = 122.0
+color = Color(0.106153, 0.106153, 0.106153, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/invntary"]
+layout_mode = 0
+offset_top = 55.0
+offset_right = 175.0
+offset_bottom = 115.0
+color = Color(0.197662, 0.197662, 0.197662, 1)
+
+[node name="inventary_btn" type="Button" parent="buttons/invntary"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 57.0
+offset_right = 172.0
+offset_bottom = 113.0
+button_mask = 0
+text = "INVENTARY"
+
+[node name="bar_probavilidad" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 159.0
+offset_top = 503.0
+offset_right = 930.0
+offset_bottom = 558.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad"]
+layout_mode = 0
+offset_right = 772.0
+offset_bottom = 50.0
+color = Color(0.138691, 0.138691, 0.138691, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad"]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 8.0
+offset_right = 762.0
+offset_bottom = 42.0
+color = Color(0.397031, 0.397031, 0.397031, 1)
+
+[node name="fallos" type="Control" parent="bar_probavilidad"]
+anchors_preset = 0
+offset_right = 771.0
+offset_bottom = 45.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/fallos"]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 8.0
+offset_right = 59.0
+offset_bottom = 42.0
+color = Color(0.294164, 0.294164, 0.294164, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/fallos"]
+layout_mode = 0
+offset_left = 717.0
+offset_top = 8.0
+offset_right = 763.0
+offset_bottom = 42.0
+color = Color(0.294164, 0.294164, 0.294164, 1)
+
+[node name="Area2D" type="Area2D" parent="bar_probavilidad/fallos"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/fallos/Area2D"]
+position = Vector2(40.25, 24.5)
+shape = SubResource("RectangleShape2D_w7ndn")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/fallos/Area2D"]
+position = Vector2(737.625, 24.5)
+shape = SubResource("RectangleShape2D_w7ndn")
+
+[node name="bajo" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 771.0
+offset_bottom = 45.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/bajo"]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 8.0
+offset_right = 210.0
+offset_bottom = 42.0
+color = Color(0.371671, 0.00796736, 0.00441864, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/bajo"]
+offset_left = 567.0
+offset_top = 8.0
+offset_right = 716.0
+offset_bottom = 42.0
+color = Color(0.371671, 0.00796736, 0.00441864, 1)
+
+[node name="Area2D" type="Area2D" parent="bar_probavilidad/bajo"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/bajo/Area2D"]
+position = Vector2(135, 25.5)
+shape = SubResource("RectangleShape2D_l7i40")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/bajo/Area2D"]
+position = Vector2(641, 25.5)
+shape = SubResource("RectangleShape2D_l7i40")
+
+[node name="medio" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 771.0
+offset_bottom = 45.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/medio"]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 8.0
+offset_right = 357.0
+offset_bottom = 42.0
+color = Color(0.944499, 0.616843, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/medio"]
+offset_left = 415.0
+offset_top = 8.0
+offset_right = 564.0
+offset_bottom = 42.0
+color = Color(0.945098, 0.615686, 0, 1)
+
+[node name="Area2D" type="Area2D" parent="bar_probavilidad/medio"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/medio/Area2D"]
+position = Vector2(283, 25.5)
+shape = SubResource("RectangleShape2D_l7i40")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/medio/Area2D"]
+position = Vector2(489, 25.5)
+shape = SubResource("RectangleShape2D_l7i40")
+
+[node name="alto" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 771.0
+offset_bottom = 45.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/alto"]
+layout_mode = 0
+offset_left = 357.0
+offset_top = 8.0
+offset_right = 382.0
+offset_bottom = 42.0
+color = Color(0.174277, 0.339422, 0.176064, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="bar_probavilidad/alto"]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 8.0
+offset_right = 416.0
+offset_bottom = 42.0
+color = Color(0.172549, 0.337255, 0.176471, 1)
+
+[node name="Area2D" type="Area2D" parent="bar_probavilidad/alto"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/alto/Area2D"]
+position = Vector2(369.438, 24.5)
+shape = SubResource("RectangleShape2D_w7ndn")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="bar_probavilidad/alto/Area2D"]
+position = Vector2(404.625, 24.5)
+shape = SubResource("RectangleShape2D_w7ndn")
+
+[node name="critico" type="Control" parent="bar_probavilidad"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 771.0
+offset_bottom = 45.0
+
+[node name="ColorRect" type="ColorRect" parent="bar_probavilidad/critico"]
+layout_mode = 0
+offset_left = 382.0
+offset_top = 8.0
+offset_right = 392.0
+offset_bottom = 42.0
+color = Color(0.0736686, 0.166838, 0.0747026, 1)
+
+[node name="Area2D" type="Area2D" parent="bar_probavilidad/critico"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bar_probavilidad/critico/Area2D"]
+position = Vector2(387, 25)
+shape = SubResource("RectangleShape2D_tj0ey")

@@ -17,7 +17,13 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
 	var direccion := Vector2.ZERO
-
+	
+	
+	if Input.is_action_pressed("ui_speed"):
+		velocidad = 450.0
+	else:
+		velocidad = 300.0
+	
 	if not dialogo_activo:
 		# get_vector ya normaliza la diagonal: moverse en diagonal no es más rápido.
 		direccion = _solo_cuatro_direcciones(
