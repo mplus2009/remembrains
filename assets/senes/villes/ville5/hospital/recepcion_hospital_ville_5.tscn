@@ -1,0 +1,87 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdr4yefrpxugb"]
+
+[ext_resource type="Script" uid="uid://bkyjtcrg4gyjg" path="res://assets/scripts/ville/ville5/hospital/interaccion.gd" id="1_iq8j5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62cq0"]
+size = Vector2(61, 20)
+
+[node name="recepcion_hospital_ville_5" type="Node2D"]
+
+[node name="suelo" type="Node2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="suelo"]
+offset_left = 259.0
+offset_top = -7.0
+offset_right = 457.0
+offset_bottom = 38.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="suelo"]
+offset_left = 2.0
+offset_top = -8.0
+offset_right = 52.0
+offset_bottom = 324.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="suelo"]
+offset_left = 6.0
+offset_top = 399.0
+offset_right = 53.0
+offset_bottom = 657.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="suelo"]
+offset_left = 9.0
+offset_top = 609.0
+offset_right = 444.0
+offset_bottom = 659.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="suelo"]
+offset_left = 597.0
+offset_top = 607.0
+offset_right = 1130.0
+offset_bottom = 657.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="suelo"]
+offset_left = 592.0
+offset_top = -11.0
+offset_right = 1132.0
+offset_bottom = 39.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="suelo"]
+offset_left = 1071.0
+offset_top = -10.0
+offset_right = 1135.0
+offset_bottom = 159.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="suelo"]
+offset_left = 1071.0
+offset_top = 238.0
+offset_right = 1135.0
+offset_bottom = 658.0
+color = Color(0.658824, 1, 1, 1)
+
+[node name="objects" type="Node2D" parent="."]
+
+[node name="limits" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="limits"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
+polygon = PackedVector2Array(-5, -9, -7, 661, 1131, 657, 1132, -11, 997, -10, 998, 40, 1075, 40, 1073, 614, 52, 616, 52, 39, 927, 39, 928, -10)
+
+[node name="Area2D" type="Area2D" parent="limits"]
+position = Vector2(-8, -15)
+script = ExtResource("1_iq8j5")
+pre_h = "habitacion_1_hospital_ville5"
+pos_h = "pasillo_1_hospital_ville_5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/Area2D"]
+position = Vector2(971, 0)
+shape = SubResource("RectangleShape2D_62cq0")
+
+[connection signal="body_entered" from="limits/Area2D" to="limits/Area2D" method="_on_body_entered"]

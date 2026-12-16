@@ -1,10 +1,16 @@
-[gd_scene load_steps=4 format=3 uid="uid://bywnku54nuu0q"]
+[gd_scene load_steps=9 format=3 uid="uid://bywnku54nuu0q"]
 
-[ext_resource type="PackedScene" uid="uid://c3q8v1h0cmdvl" path="res://assets/senes/villes/ville5/hospital/habitacion_player_hospital_ville_5.tscn" id="1_dmw3s"]
+[ext_resource type="PackedScene" uid="uid://c3q8v1h0cmdvl" path="res://assets/senes/villes/ville5/hospital/piso2/habitacion_player_hospital_ville_5.tscn" id="1_dmw3s"]
+[ext_resource type="Script" uid="uid://cqlqrecfbckqm" path="res://assets/scripts/ville/ville5/hospital/hospital_ville_5_interior.gd" id="1_mlbwd"]
 [ext_resource type="PackedScene" uid="uid://cb2mkuijbaqpx" path="res://assets/senes/player/player.tscn" id="2_03h8g"]
-[ext_resource type="PackedScene" uid="uid://bp14jtrbv75qs" path="res://assets/senes/villes/ville5/hospital/pasillo_1_hospital_ville_5.tscn" id="2_mlbwd"]
+[ext_resource type="PackedScene" uid="uid://bp14jtrbv75qs" path="res://assets/senes/villes/ville5/hospital/piso2/pasillo_1_hospital_ville_5.tscn" id="2_mlbwd"]
+[ext_resource type="PackedScene" uid="uid://cld57hl4fwf5e" path="res://assets/senes/villes/ville5/hospital/piso2/habitacion_1_hospital_ville_5.tscn" id="4_ftjug"]
+[ext_resource type="PackedScene" uid="uid://bs5orhbsgg7s0" path="res://assets/senes/villes/ville5/hospital/piso2/habitacion_2_hospital_ville_5.tscn" id="5_tpv6s"]
+[ext_resource type="PackedScene" uid="uid://8rhqtsbc3usv" path="res://assets/senes/villes/ville5/hospital/piso2/habitacion_5_hospital_ville5.tscn" id="6_gd6ia"]
+[ext_resource type="PackedScene" uid="uid://cbpb4uwqu3223" path="res://assets/senes/villes/ville5/hospital/piso2/habitacion_4_hospital_ville_5.tscn" id="7_w8emv"]
 
 [node name="hospital_ville5_interior" type="Node2D"]
+script = ExtResource("1_mlbwd")
 
 [node name="backroum" type="ColorRect" parent="."]
 offset_left = -2097.0
@@ -16,11 +22,25 @@ color = Color(0.0895377, 0.0895377, 0.0895377, 1)
 [node name="sene" type="Node2D" parent="."]
 position = Vector2(86, -124)
 
-[node name="habitacion_player_hospital_ville5" parent="sene" instance=ExtResource("1_dmw3s")]
+[node name="piso2" type="Node2D" parent="sene"]
+
+[node name="pasillo_1_hospital_ville_5" parent="sene/piso2" instance=ExtResource("2_mlbwd")]
+position = Vector2(1034, 207)
+
+[node name="habitacion_player_hospital_ville5" parent="sene/piso2" instance=ExtResource("1_dmw3s")]
 position = Vector2(19, 502)
 
-[node name="pasillo_1_hospital_ville_5" parent="sene" instance=ExtResource("2_mlbwd")]
-position = Vector2(1034, 207)
+[node name="habitacion_1_hospital_ville5" parent="sene/piso2" instance=ExtResource("4_ftjug")]
+position = Vector2(1367, 503)
+
+[node name="habitacion_2_hospital_ville5" parent="sene/piso2" instance=ExtResource("5_tpv6s")]
+position = Vector2(819, -444)
+
+[node name="habitacion_5_hospital_ville5" parent="sene/piso2" instance=ExtResource("6_gd6ia")]
+position = Vector2(-1176, 412)
+
+[node name="habitacion_4_hospital_ville5" parent="sene/piso2" instance=ExtResource("7_w8emv")]
+position = Vector2(-433, -450)
 
 [node name="player" type="Node2D" parent="."]
 

@@ -1,4 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://bp14jtrbv75qs"]
+[gd_scene load_steps=6 format=3 uid="uid://bp14jtrbv75qs"]
+
+[ext_resource type="Script" uid="uid://bkyjtcrg4gyjg" path="res://assets/scripts/ville/ville5/hospital/interaccion.gd" id="1_kvmld"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rvreh"]
 size = Vector2(2350, 97)
@@ -8,6 +10,9 @@ size = Vector2(133, 1078)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8jyqw"]
 size = Vector2(252, 111)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_du2q0"]
+size = Vector2(100, 179.5)
 
 [node name="pasillo_1_hospital_ville_5" type="Node2D"]
 scale = Vector2(0.5, 0.5)
@@ -28,7 +33,7 @@ offset_bottom = 614.0
 color = Color(0.619608, 1, 1, 1)
 
 [node name="ColorRect3" type="ColorRect" parent="suelo"]
-offset_left = -2489.0
+offset_left = -2506.0
 offset_top = -1.0
 offset_right = -180.0
 offset_bottom = 86.0
@@ -84,7 +89,7 @@ color = Color(0.619608, 1, 1, 1)
 
 [node name="ColorRect11" type="ColorRect" parent="suelo"]
 offset_left = -3037.0
-offset_top = 1565.0
+offset_top = 1484.0
 offset_right = -2904.0
 offset_bottom = 2563.0
 color = Color(0.619608, 1, 1, 1)
@@ -143,10 +148,69 @@ polygon = PackedVector2Array(2518, 614, 2518, 528, 0, 528, 0, 612)
 polygon = PackedVector2Array(-176, 614, -178, 526, -2496, 526, -2502, 2464, -2610, 2468, -2612, 2574, -2364, 2572, -2372, 614)
 
 [node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
-polygon = PackedVector2Array(-2790, 2464, -2792, 2574, -3040, 2572, -3038, 1566, -2900, 1564, -2904, 2464)
+polygon = PackedVector2Array(-2790, 2464, -2792, 2574, -3040, 2572, -3040, 1482, -2904, 1484, -2904, 2464)
 
 [node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
-polygon = PackedVector2Array(-2904, 1310, -3036, 1308, -3044, -2, -2682, 0, -2686, 98, -2910, 96)
+polygon = PackedVector2Array(-2910, 1308, -3044, 1310, -3044, -2, -2684, 2, -2686, 98, -2910, 96)
 
 [node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
-polygon = PackedVector2Array(-2482, 6, -180, 0, -180, 90, -2486, 90)
+polygon = PackedVector2Array(-2504, -4, -180, 0, -180, 90, -2506, 86)
+
+[node name="doors" type="Node2D" parent="limits"]
+
+[node name="h_player" type="Area2D" parent="limits/doors"]
+position = Vector2(214, 264)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "habitacion_player_hospital_ville5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_player"]
+position = Vector2(-302, 406)
+shape = SubResource("RectangleShape2D_du2q0")
+
+[node name="h_1" type="Area2D" parent="limits/doors"]
+position = Vector2(2898, 266)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "habitacion_1_hospital_ville5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_1"]
+position = Vector2(-304, 416)
+shape = SubResource("RectangleShape2D_du2q0")
+
+[node name="h_2" type="Area2D" parent="limits/doors"]
+position = Vector2(210, -358)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "habitacion_2_hospital_ville5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_2"]
+position = Vector2(-298, 276)
+shape = SubResource("RectangleShape2D_du2q0")
+
+[node name="h_4" type="Area2D" parent="limits/doors"]
+position = Vector2(-2282, -358)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "habitacion_4_hospital_ville5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_4"]
+position = Vector2(-306, 284)
+shape = SubResource("RectangleShape2D_du2q0")
+
+[node name="h_5" type="Area2D" parent="limits/doors"]
+position = Vector2(-2740, 1066)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "habitacion_5_hospital_ville5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_5"]
+position = Vector2(-362.25, 334)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_du2q0")
+
+[connection signal="body_entered" from="limits/doors/h_player" to="limits/doors/h_player" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/doors/h_1" to="limits/doors/h_1" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/doors/h_2" to="limits/doors/h_2" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/doors/h_4" to="limits/doors/h_4" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/doors/h_5" to="limits/doors/h_5" method="_on_body_entered"]
