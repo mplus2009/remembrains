@@ -5,7 +5,8 @@ var inventary
 var habilidad
 var mision_list
 var player_moved
-
+var pre_habitacion
+var pos_habitacion
 
 #interfaz
 var dialogue = false
@@ -29,3 +30,9 @@ func save(dicc :):
 	archivo.close()
 	archivo = FileAccess.open("user://SAVE.json", FileAccess.READ)
 	print(archivo.get_as_text())
+	
+func animed_habitacion(pre_habitacion,pos_habitacion):
+	
+	var twn = Tween.new()
+	
+	pass

@@ -1,0 +1,88 @@
+[gd_scene load_steps=5 format=3 uid="uid://c3q8v1h0cmdvl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2mtv2"]
+size = Vector2(936, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idfj7"]
+size = Vector2(60, 667)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p82r0"]
+size = Vector2(1108, 51)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkfeb"]
+size = Vector2(110, 49)
+
+[node name="habitacion_player_hospital_ville5" type="Node2D"]
+metadata/_edit_horizontal_guides_ = [39.0, -10.0]
+metadata/_edit_vertical_guides_ = [927.0]
+
+[node name="suelo" type="Node2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="suelo"]
+offset_left = -6.0
+offset_top = -10.0
+offset_right = 926.0
+offset_bottom = 39.0
+color = Color(0.74902, 1, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="suelo"]
+offset_left = 27.0
+offset_top = 616.0
+offset_right = 1121.0
+offset_bottom = 659.0
+color = Color(0.74902, 1, 1, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="suelo"]
+offset_left = -6.0
+offset_top = 21.0
+offset_right = 52.0
+offset_bottom = 659.0
+color = Color(0.74902, 1, 1, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="suelo"]
+offset_left = 1074.0
+offset_top = -10.0
+offset_right = 1132.0
+offset_bottom = 659.0
+color = Color(0.74902, 1, 1, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="suelo"]
+offset_left = 1015.0
+offset_top = -10.0
+offset_right = 1128.0
+offset_bottom = 39.0
+color = Color(0.74902, 1, 1, 1)
+
+[node name="objects" type="Node2D" parent="."]
+
+[node name="limits" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="limits"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/StaticBody2D"]
+visible = false
+position = Vector2(458, 15)
+shape = SubResource("RectangleShape2D_2mtv2")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="limits/StaticBody2D"]
+visible = false
+position = Vector2(20, 323.5)
+shape = SubResource("RectangleShape2D_idfj7")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="limits/StaticBody2D"]
+visible = false
+position = Vector2(544, 637.5)
+shape = SubResource("RectangleShape2D_p82r0")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="limits/StaticBody2D"]
+visible = false
+position = Vector2(1100, 323.5)
+shape = SubResource("RectangleShape2D_idfj7")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="limits/StaticBody2D"]
+visible = false
+position = Vector2(1070, 14.5)
+shape = SubResource("RectangleShape2D_mkfeb")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
+polygon = PackedVector2Array(-5, -9, -7, 661, 1131, 657, 1132, -11, 1016, -9, 1015, 38, 1075, 40, 1073, 614, 52, 616, 52, 39, 927, 39, 928, -10)
