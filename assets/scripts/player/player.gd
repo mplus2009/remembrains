@@ -9,6 +9,12 @@ extends CharacterBody2D
 ## Sprite animado con las animaciones: idle, walk_right, walk_left, walk_down, walk_up.
 @onready var anim: AnimatedSprite2D = get_node_or_null("AnimatedSprite2D") as AnimatedSprite2D
 
+## interfaz de dialogo
+@onready var dialogo = $Camera2D/ui_dialogue
+
+
+
+
 
 func _ready() -> void:
 	if anim == null:
@@ -17,6 +23,16 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
 	var direccion := Vector2.ZERO
+	
+	#activar dialogo
+	if Autoload.dialogue ==true:
+		dialogo.visible=true
+	if Autoload.dialogue ==false:
+		dialogo.visible=false
+	
+	
+	
+	
 	
 	
 	if Input.is_action_pressed("ui_speed"):

@@ -1,4 +1,6 @@
-[gd_scene format=3 uid="uid://mdetw405l3ou"]
+[gd_scene load_steps=2 format=3 uid="uid://mdetw405l3ou"]
+
+[ext_resource type="Script" uid="uid://dg8rxw40yxhsn" path="res://assets/scripts/ui/ui_dialogue.gd" id="1_k0wy4"]
 
 [node name="ui_dialogue" type="Control"]
 layout_mode = 3
@@ -7,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_k0wy4")
 metadata/_edit_horizontal_guides_ = [347.0]
 
 [node name="buttons" type="Control" parent="."]
@@ -194,3 +197,5 @@ theme_override_font_sizes/normal_font_size = 25
 bbcode_enabled = true
 text = "Mike"
 scroll_active = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]

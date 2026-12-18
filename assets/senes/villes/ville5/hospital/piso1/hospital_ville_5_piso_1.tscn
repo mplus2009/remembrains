@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://cn7htqggwmlbj"]
+
+[ext_resource type="PackedScene" uid="uid://bdr4yefrpxugb" path="res://assets/senes/villes/ville5/hospital/recepcion_hospital_ville_5.tscn" id="1_mfcg4"]
+[ext_resource type="PackedScene" uid="uid://cb2mkuijbaqpx" path="res://assets/senes/player/player.tscn" id="1_t11sn"]
+[ext_resource type="PackedScene" uid="uid://cmc4pmupsnj7e" path="res://assets/senes/villes/ville5/elevador_1_2.tscn" id="2_mc2ow"]
+
+[node name="hospital_ville5_piso1" type="Node2D"]
+
+[node name="piso1" type="Node2D" parent="."]
+
+[node name="recepcion_hospital_ville_5" parent="piso1" instance=ExtResource("1_mfcg4")]
+position = Vector2(-553, -46)
+
+[node name="elevador_1_2" parent="piso1" instance=ExtResource("2_mc2ow")]
+position = Vector2(-396, -351)
+
+[node name="player" parent="." instance=ExtResource("1_t11sn")]
+position = Vector2(-6, 52)

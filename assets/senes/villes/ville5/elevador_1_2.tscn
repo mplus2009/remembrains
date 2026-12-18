@@ -1,0 +1,203 @@
+[gd_scene load_steps=10 format=3 uid="uid://cmc4pmupsnj7e"]
+
+[ext_resource type="Script" uid="uid://bkyjtcrg4gyjg" path="res://assets/scripts/ville/ville5/hospital/interaccion.gd" id="1_kjqwc"]
+[ext_resource type="Script" uid="uid://cihcpg8al6c50" path="res://assets/senes/villes/ville5/hospital/elevador.gd" id="2_dhiy0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dkdqv"]
+size = Vector2(85, 51)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dhiy0"]
+size = Vector2(72, 71)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kjqwc"]
+size = Vector2(271, 76)
+
+[sub_resource type="Animation" id="Animation_dkdqv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suelo/pueras/ColorRect:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(440, 257)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suelo/pueras/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(264, 258)]
+}
+
+[sub_resource type="Animation" id="Animation_dhiy0"]
+resource_name = "close_doors"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suelo/pueras/ColorRect:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.766667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(440, 257), Vector2(394, 257)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suelo/pueras/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0666666, 0.833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(262, 258), Vector2(310, 258)]
+}
+
+[sub_resource type="Animation" id="Animation_s8cq5"]
+resource_name = "open_doors"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("suelo/pueras/ColorRect:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(394, 257), Vector2(440, 257)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("suelo/pueras/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(310, 258), Vector2(262, 258)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_s8cq5"]
+_data = {
+&"RESET": SubResource("Animation_dkdqv"),
+&"close_doors": SubResource("Animation_dhiy0"),
+&"open_doors": SubResource("Animation_s8cq5")
+}
+
+[node name="elevador_1_2" type="Node2D"]
+
+[node name="suelo" type="Node2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="suelo"]
+offset_left = 183.0
+offset_top = 20.0
+offset_right = 631.0
+offset_bottom = 72.0
+color = Color(0.686275, 1, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="suelo"]
+offset_left = 439.0
+offset_top = 251.0
+offset_right = 646.0
+offset_bottom = 303.0
+color = Color(0.686275, 1, 1, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="suelo"]
+offset_left = 571.0
+offset_top = 20.0
+offset_right = 643.0
+offset_bottom = 301.0
+color = Color(0.686275, 1, 1, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="suelo"]
+offset_left = 190.0
+offset_top = 251.0
+offset_right = 350.0
+offset_bottom = 303.0
+color = Color(0.686275, 1, 1, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="suelo"]
+offset_left = 185.0
+offset_top = 21.0
+offset_right = 257.0
+offset_bottom = 302.0
+color = Color(0.686275, 1, 1, 1)
+
+[node name="pueras" type="Node2D" parent="suelo"]
+
+[node name="ColorRect" type="ColorRect" parent="suelo/pueras"]
+offset_left = 440.0
+offset_top = 257.0
+offset_right = 526.0
+offset_bottom = 297.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="suelo/pueras/ColorRect"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="suelo/pueras/ColorRect/StaticBody2D"]
+position = Vector2(40.5, 23.5)
+shape = SubResource("RectangleShape2D_dkdqv")
+
+[node name="ColorRect2" type="ColorRect" parent="suelo/pueras"]
+offset_left = 264.0
+offset_top = 258.0
+offset_right = 348.0
+offset_bottom = 298.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="suelo/pueras/ColorRect2"]
+position = Vector2(2, -5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="suelo/pueras/ColorRect2/StaticBody2D"]
+position = Vector2(40.5, 23.5)
+shape = SubResource("RectangleShape2D_dkdqv")
+
+[node name="limits" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="limits"]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="limits/StaticBody2D"]
+polygon = PackedVector2Array(351, 250, 351, 304, 185, 303, 180, 19, 644, 19, 647, 305, 436, 306, 436, 252, 573, 252, 570, 71, 255, 70, 256, 250)
+
+[node name="Area2D" type="Area2D" parent="limits"]
+position = Vector2(-577, 301)
+script = ExtResource("1_kjqwc")
+pre_h = "elevador_1_2"
+pos_h = "pasillo_1_hospital_ville_5"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/Area2D"]
+position = Vector2(974, 31.5)
+shape = SubResource("RectangleShape2D_dhiy0")
+
+[node name="transporte" type="Area2D" parent="limits"]
+position = Vector2(-565, 151)
+script = ExtResource("2_dhiy0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/transporte"]
+position = Vector2(981.5, -11)
+shape = SubResource("RectangleShape2D_kjqwc")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_s8cq5")
+}
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="body_entered" from="limits/Area2D" to="limits/Area2D" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/transporte" to="limits/transporte" method="_on_body_entered"]
+[connection signal="body_exited" from="limits/transporte" to="limits/transporte" method="_on_body_exited"]

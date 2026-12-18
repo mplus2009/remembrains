@@ -12,7 +12,7 @@ size = Vector2(133, 1078)
 size = Vector2(252, 111)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_du2q0"]
-size = Vector2(100, 179.5)
+size = Vector2(136, 140)
 
 [node name="pasillo_1_hospital_ville_5" type="Node2D"]
 scale = Vector2(0.5, 0.5)
@@ -209,8 +209,20 @@ position = Vector2(-362.25, 334)
 rotation = 1.5708
 shape = SubResource("RectangleShape2D_du2q0")
 
+[node name="acensor_1_2" type="Area2D" parent="limits/doors"]
+position = Vector2(2948, -1396)
+script = ExtResource("1_kvmld")
+pre_h = "pasillo_1_hospital_ville_5"
+pos_h = "elevador_1_2"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/acensor_1_2"]
+position = Vector2(-372, 316)
+rotation = 1.5708
+shape = SubResource("RectangleShape2D_du2q0")
+
 [connection signal="body_entered" from="limits/doors/h_player" to="limits/doors/h_player" method="_on_body_entered"]
 [connection signal="body_entered" from="limits/doors/h_1" to="limits/doors/h_1" method="_on_body_entered"]
 [connection signal="body_entered" from="limits/doors/h_2" to="limits/doors/h_2" method="_on_body_entered"]
 [connection signal="body_entered" from="limits/doors/h_4" to="limits/doors/h_4" method="_on_body_entered"]
 [connection signal="body_entered" from="limits/doors/h_5" to="limits/doors/h_5" method="_on_body_entered"]
+[connection signal="body_entered" from="limits/doors/acensor_1_2" to="limits/doors/acensor_1_2" method="_on_body_entered"]

@@ -15,6 +15,7 @@ offset_top = -10.0
 offset_right = 926.0
 offset_bottom = 39.0
 color = Color(0.74902, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect2" type="ColorRect" parent="suelo"]
 offset_left = 27.0
@@ -22,6 +23,7 @@ offset_top = 616.0
 offset_right = 1121.0
 offset_bottom = 659.0
 color = Color(0.74902, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect3" type="ColorRect" parent="suelo"]
 offset_left = -6.0
@@ -29,6 +31,7 @@ offset_top = 21.0
 offset_right = 52.0
 offset_bottom = 659.0
 color = Color(0.74902, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect4" type="ColorRect" parent="suelo"]
 offset_left = 1074.0
@@ -36,6 +39,7 @@ offset_top = -10.0
 offset_right = 1132.0
 offset_bottom = 659.0
 color = Color(0.74902, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="ColorRect5" type="ColorRect" parent="suelo"]
 offset_left = 998.0
@@ -43,6 +47,7 @@ offset_top = -10.0
 offset_right = 1128.0
 offset_bottom = 39.0
 color = Color(0.74902, 1, 1, 1)
+metadata/_edit_use_anchors_ = true
 
 [node name="objects" type="Node2D" parent="."]
 

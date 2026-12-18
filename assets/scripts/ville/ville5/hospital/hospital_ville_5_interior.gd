@@ -1,7 +1,10 @@
 extends Node2D
-
+@onready var animed = $AnimationPlayer
 
 func animed_habitacion():
+	
+	
+	
 	Autoload.animed_h =false
 	var twn_pos =create_tween()
 	var twn_pre =create_tween()
@@ -10,6 +13,8 @@ func animed_habitacion():
 	
 
 func _physics_process(delta: float) -> void:
+	
+	
 	
 	if Autoload.animed_h==true:
 		animed_habitacion()

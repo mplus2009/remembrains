@@ -5,14 +5,23 @@ var inventary
 var habilidad
 var mision_list
 var player_moved
+##habitacion anterior
 var pre_h
+##Habitacion posterior
 var pos_h
+
 var animed_h =false
+var elevador_animed= false
+
 
 #interfaz
-var dialogue = false
+var dialogue
 var options_dialogue = false
 var misions = false
+var destino_elevador = ''
+var text_dialogue
+
+
 
 var diccionario={
 	'capitulo' = 0,
