@@ -20,8 +20,11 @@ var options_dialogue = false
 var misions = false
 var destino_elevador = ''
 var text_dialogue
-
-
+var esena_next
+var text_accion
+var txt_text_accion
+var zone_dialogue
+var spawn ='spwn-bed'
 
 var diccionario={
 	'capitulo' = 0,

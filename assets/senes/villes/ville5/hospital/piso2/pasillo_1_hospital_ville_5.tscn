@@ -12,7 +12,7 @@ size = Vector2(133, 1078)
 size = Vector2(252, 111)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_du2q0"]
-size = Vector2(136, 140)
+size = Vector2(96, 120)
 
 [node name="pasillo_1_hospital_ville_5" type="Node2D"]
 scale = Vector2(0.5, 0.5)
@@ -175,7 +175,7 @@ pre_h = "pasillo_1_hospital_ville_5"
 pos_h = "habitacion_1_hospital_ville5"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_1"]
-position = Vector2(-304, 416)
+position = Vector2(-306, 420)
 shape = SubResource("RectangleShape2D_du2q0")
 
 [node name="h_2" type="Area2D" parent="limits/doors"]
@@ -216,7 +216,7 @@ pre_h = "pasillo_1_hospital_ville_5"
 pos_h = "elevador_1_2"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/acensor_1_2"]
-position = Vector2(-372, 316)
+position = Vector2(-376, 292)
 rotation = 1.5708
 shape = SubResource("RectangleShape2D_du2q0")
 

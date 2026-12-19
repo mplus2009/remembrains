@@ -1,5 +1,12 @@
 extends Node2D
 @onready var animed = $AnimationPlayer
+@onready var player = $player/player
+
+func _ready() -> void:
+	var posicion = find_child(Autoload.spawn)
+	player.position.x=posicion.position.x
+	player.position.y=posicion.position.y
+
 
 func animed_habitacion():
 	

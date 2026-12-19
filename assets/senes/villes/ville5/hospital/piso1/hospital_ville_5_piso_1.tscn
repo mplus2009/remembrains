@@ -13,6 +13,12 @@ position = Vector2(-553, -46)
 
 [node name="elevador_1_2" parent="piso1" instance=ExtResource("2_mc2ow")]
 position = Vector2(-396, -351)
+esena_next = "res://assets/senes/villes/ville5/hospital/hospital_ville_5_interior.tscn"
+
+[node name="Area2D" parent="piso1/elevador_1_2/limits" index="1"]
+pos_h = "recepcion_hospital_ville_5"
 
 [node name="player" parent="." instance=ExtResource("1_t11sn")]
 position = Vector2(-6, 52)
+
+[editable path="piso1/elevador_1_2"]

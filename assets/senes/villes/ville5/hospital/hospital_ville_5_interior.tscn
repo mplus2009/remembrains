@@ -81,6 +81,7 @@ position = Vector2(-433, -450)
 
 [node name="elevador_1_2" parent="sene" instance=ExtResource("9_akhww")]
 position = Vector2(1926, -599)
+esena_next = "res://assets/senes/villes/ville5/hospital/piso1/hospital_ville_5_piso_1.tscn"
 
 [node name="player" type="Node2D" parent="."]
 
@@ -98,3 +99,11 @@ color = Color(0, 0, 0, 0)
 libraries = {
 &"": SubResource("AnimationLibrary_542cl")
 }
+
+[node name="spawns" type="Node2D" parent="."]
+
+[node name="spwn-bed" type="Marker2D" parent="spawns"]
+position = Vector2(306, 483)
+
+[node name="spwn-elevator-1_2" type="Marker2D" parent="spawns"]
+position = Vector2(2408, -381)

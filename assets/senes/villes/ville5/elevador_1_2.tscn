@@ -1,5 +1,6 @@
-[gd_scene load_steps=10 format=3 uid="uid://cmc4pmupsnj7e"]
+[gd_scene load_steps=11 format=3 uid="uid://cmc4pmupsnj7e"]
 
+[ext_resource type="Script" uid="uid://b440egho571oo" path="res://assets/scripts/ville/ville5/hospital/elevador_1_2.gd" id="1_dkdqv"]
 [ext_resource type="Script" uid="uid://bkyjtcrg4gyjg" path="res://assets/scripts/ville/ville5/hospital/interaccion.gd" id="1_kjqwc"]
 [ext_resource type="Script" uid="uid://cihcpg8al6c50" path="res://assets/senes/villes/ville5/hospital/elevador.gd" id="2_dhiy0"]
 
@@ -101,6 +102,7 @@ _data = {
 }
 
 [node name="elevador_1_2" type="Node2D"]
+script = ExtResource("1_dkdqv")
 
 [node name="suelo" type="Node2D" parent="."]
 

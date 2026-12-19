@@ -199,3 +199,20 @@ text = "Mike"
 scroll_active = false
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+
+[node name="text_accion" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 400.0
+offset_right = 1112.0
+offset_bottom = 73.0
+
+[node name="accion_text" type="RichTextLabel" parent="text_accion"]
+layout_mode = 0
+offset_left = 211.0
+offset_top = -1.0
+offset_right = 731.0
+offset_bottom = 70.0
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "Presione"
+horizontal_alignment = 2
