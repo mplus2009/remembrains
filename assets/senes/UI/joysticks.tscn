@@ -1,0 +1,94 @@
+[gd_scene load_steps=10 format=3 uid="uid://de0hjw2jxodgq"]
+
+[ext_resource type="Script" uid="uid://b3o2u87tkkmb3" path="res://assets/scripts/ui/joysticks.gd" id="1_ug7w5"]
+[ext_resource type="Script" uid="uid://bqx7nty6cxx6u" path="res://assets/scripts/ui/centro_joystick.gd" id="2_mydok"]
+[ext_resource type="Texture2D" uid="uid://bp3aqaklfh743" path="res://assets/sprites/UI/VirtualJoystickPack/SmallHandleFilled.png" id="3_7omno"]
+[ext_resource type="Texture2D" uid="uid://7nleesdueo32" path="res://assets/sprites/UI/VirtualJoystickPack/JoystickSplitted.png" id="4_cwmno"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qlewi"]
+size = Vector2(73.5, 65)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ug7w5"]
+size = Vector2(80.5, 65.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mydok"]
+size = Vector2(61, 58)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7omno"]
+size = Vector2(67, 57)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qlewi"]
+radius = 44.1022
+
+[node name="joysticks" type="Control"]
+visible = false
+modulate = Color(1, 1, 1, 0.8)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ug7w5")
+
+[node name="bases" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 46.0
+offset_top = 402.0
+offset_right = 228.0
+offset_bottom = 593.0
+
+[node name="direcciones" type="Node2D" parent="."]
+
+[node name="up" type="Area2D" parent="direcciones"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="direcciones/up"]
+position = Vector2(161, 374)
+shape = SubResource("RectangleShape2D_qlewi")
+
+[node name="down" type="Area2D" parent="direcciones"]
+collision_layer = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="direcciones/down"]
+position = Vector2(164, 540)
+shape = SubResource("RectangleShape2D_ug7w5")
+
+[node name="left" type="Area2D" parent="direcciones"]
+collision_layer = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="direcciones/left"]
+position = Vector2(78, 465)
+shape = SubResource("RectangleShape2D_mydok")
+
+[node name="rigth" type="Area2D" parent="direcciones"]
+collision_layer = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="direcciones/rigth"]
+position = Vector2(247, 457)
+shape = SubResource("RectangleShape2D_7omno")
+
+[node name="centro" type="CharacterBody2D" parent="direcciones"]
+collision_layer = 8
+script = ExtResource("2_mydok")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="direcciones/centro"]
+position = Vector2(163, 457)
+shape = SubResource("CircleShape2D_qlewi")
+
+[node name="Sprite2D" type="Sprite2D" parent="direcciones"]
+position = Vector2(159, 458)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("4_cwmno")
+
+[node name="Sprite2D2" type="Sprite2D" parent="direcciones"]
+position = Vector2(161, 457)
+texture = ExtResource("3_7omno")
+
+[connection signal="body_entered" from="direcciones/up" to="." method="_on_up_body_entered"]
+[connection signal="body_exited" from="direcciones/up" to="." method="_on_up_body_exited"]
+[connection signal="body_entered" from="direcciones/down" to="." method="_on_down_body_entered"]
+[connection signal="body_exited" from="direcciones/down" to="." method="_on_down_body_exited"]
+[connection signal="body_entered" from="direcciones/left" to="." method="_on_left_body_entered"]
+[connection signal="body_exited" from="direcciones/left" to="." method="_on_left_body_exited"]
+[connection signal="body_entered" from="direcciones/rigth" to="." method="_on_rigth_body_entered"]
+[connection signal="body_exited" from="direcciones/rigth" to="." method="_on_rigth_body_exited"]

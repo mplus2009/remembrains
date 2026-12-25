@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://27o2xhpvn6xp"]
+
+[node name="pasillo_doctores_hospital_vlle5" type="Node2D"]
+metadata/_edit_horizontal_guides_ = [640.0]
+
+[node name="suelo" type="Node2D" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="suelo"]
+offset_left = 650.0
+offset_top = -293.0
+offset_right = 725.0
+offset_bottom = 50.0
+
+[node name="ColorRect2" type="ColorRect" parent="suelo"]
+offset_left = 356.0
+offset_top = -295.0
+offset_right = 420.0
+offset_bottom = 640.0
+
+[node name="ColorRect3" type="ColorRect" parent="suelo"]
+offset_left = 420.0
+offset_top = 576.0
+offset_right = 481.0
+offset_bottom = 640.0
+pivot_offset = Vector2(29, 26)
+
+[node name="ColorRect4" type="ColorRect" parent="suelo"]
+offset_left = 609.0
+offset_top = 575.0
+offset_right = 673.0
+offset_bottom = 639.0
+
+[node name="ColorRect5" type="ColorRect" parent="suelo"]
+offset_left = 673.0
+offset_top = 146.0
+offset_right = 737.0
+offset_bottom = 639.0
+
+[node name="ColorRect6" type="ColorRect" parent="suelo"]
+offset_left = 425.0
+offset_top = -301.0
+offset_right = 504.0
+offset_bottom = 500.0
+rotation = 1.5708
+
+[node name="ColorRect7" type="ColorRect" parent="suelo"]
+offset_left = 1535.0
+offset_top = -301.0
+offset_right = 1610.0
+offset_bottom = 583.0
+rotation = 1.5708
+
+[node name="objects" type="Node2D" parent="."]
+
+[node name="limits" type="Node2D" parent="."]

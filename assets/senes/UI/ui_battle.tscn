@@ -1,6 +1,8 @@
-[gd_scene load_steps=6 format=3 uid="uid://c318nawgfi7vj"]
+[gd_scene load_steps=8 format=3 uid="uid://c318nawgfi7vj"]
 
 [ext_resource type="Texture2D" uid="uid://itg5yu8ikgro" path="res://assets/sprites/guns_2d_prototype_asset_pack/Person-02.png" id="1_l7i40"]
+[ext_resource type="Script" uid="uid://cl2yqu1icpi6k" path="res://assets/scripts/ui/ui_battle_admin.gd" id="1_tj0ey"]
+[ext_resource type="ButtonGroup" uid="uid://cuf80r1tsugjf" path="res://assets/senes/UI/buttons_groups/b_w_i.tres" id="2_hq804"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_w7ndn"]
 size = Vector2(27.1875, 33)
@@ -17,6 +19,7 @@ size = Vector2(5, 34)
 [node name="ui_battle" type="Control"]
 layout_mode = 3
 anchors_preset = 0
+script = ExtResource("1_tj0ey")
 
 [node name="backgroum" type="ColorRect" parent="."]
 layout_mode = 0
@@ -27,7 +30,6 @@ offset_bottom = 733.0
 color = Color(0.0431462, 0.0431462, 0.0431462, 1)
 
 [node name="dialogue" type="Control" parent="."]
-visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -77,6 +79,14 @@ offset_top = 45.0
 offset_right = 1143.0
 offset_bottom = 480.0
 
+[node name="selector" type="ColorRect" parent="buttons"]
+layout_mode = 0
+offset_left = -5.0
+offset_top = 259.0
+offset_right = 174.0
+offset_bottom = 327.0
+color = Color(0.8, 0.945098, 0, 1)
+
 [node name="battle" type="Control" parent="buttons"]
 anchors_preset = 0
 offset_right = 40.0
@@ -102,8 +112,11 @@ offset_left = 2.0
 offset_top = 56.0
 offset_right = 173.0
 offset_bottom = 113.0
-button_mask = 0
+pivot_offset = Vector2(84, 27)
+toggle_mode = true
+button_group = ExtResource("2_hq804")
 text = "BATTLE"
+flat = true
 
 [node name="walk" type="Control" parent="buttons"]
 layout_mode = 3
@@ -132,8 +145,12 @@ offset_left = 2.0
 offset_top = 57.0
 offset_right = 173.0
 offset_bottom = 113.0
+toggle_mode = true
 button_mask = 0
+keep_pressed_outside = true
+button_group = ExtResource("2_hq804")
 text = "WALK"
+flat = true
 
 [node name="invntary" type="Control" parent="buttons"]
 layout_mode = 3
@@ -162,8 +179,260 @@ offset_left = 2.0
 offset_top = 57.0
 offset_right = 172.0
 offset_bottom = 113.0
+toggle_mode = true
 button_mask = 0
+button_group = ExtResource("2_hq804")
 text = "INVENTARY"
+flat = true
+
+[node name="battle_options" type="Control" parent="buttons"]
+anchors_preset = 0
+offset_left = -970.0
+offset_top = -12.0
+offset_right = -842.0
+offset_bottom = 341.0
+
+[node name="backgroum" type="Control" parent="buttons/battle_options"]
+anchors_preset = 0
+offset_left = 18.0
+offset_top = 3.0
+offset_right = 58.0
+offset_bottom = 43.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/backgroum"]
+layout_mode = 0
+offset_left = -18.0
+offset_top = -3.0
+offset_right = 110.0
+offset_bottom = 345.0
+
+[node name="ColorRect3" type="ColorRect" parent="buttons/battle_options/backgroum"]
+layout_mode = 0
+offset_left = -16.0
+offset_right = 106.0
+offset_bottom = 341.0
+color = Color(0.126218, 0.126218, 0.126218, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/backgroum"]
+layout_mode = 0
+offset_left = -16.0
+offset_right = 106.0
+offset_bottom = 45.0
+color = Color(0.214028, 0.214028, 0.214027, 1)
+
+[node name="text" type="Label" parent="buttons/battle_options/backgroum"]
+auto_translate_mode = 1
+layout_mode = 0
+offset_right = 102.0
+offset_bottom = 44.0
+text = "BATTLE"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="buttons" type="Control" parent="buttons/battle_options"]
+anchors_preset = 0
+offset_left = 19.0
+offset_top = 51.0
+offset_right = 116.0
+offset_bottom = 319.0
+
+[node name="group_battle_btn1" type="Control" parent="buttons/battle_options/buttons"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn1"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn1"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn1"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN1"
+flat = true
+
+[node name="group_battle_btn2" type="Control" parent="buttons/battle_options/buttons"]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 48.0
+offset_right = 40.0
+offset_bottom = 88.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn2"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn2"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn2" type="Button" parent="buttons/battle_options/buttons/group_battle_btn2"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN2"
+flat = true
+
+[node name="group_battle_btn3" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_top = 100.0
+offset_right = 40.0
+offset_bottom = 140.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn3"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn3"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn3"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN3"
+flat = true
+
+[node name="group_battle_btn4" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_top = 148.0
+offset_right = 40.0
+offset_bottom = 188.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn4"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn4"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn4"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN4"
+flat = true
+
+[node name="group_battle_btn5" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_top = 196.0
+offset_right = 40.0
+offset_bottom = 236.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn5"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn5"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn5"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN5"
+flat = true
+
+[node name="group_battle_btn6" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_top = 244.0
+offset_right = 40.0
+offset_bottom = 284.0
+
+[node name="ColorRect" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn6"]
+layout_mode = 0
+offset_top = 6.0
+offset_right = 102.0
+offset_bottom = 40.0
+
+[node name="ColorRect2" type="ColorRect" parent="buttons/battle_options/buttons/group_battle_btn6"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 7.0
+offset_right = 102.0
+offset_bottom = 39.0
+color = Color(0.176655, 0.176655, 0.176655, 1)
+
+[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn6"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 8.0
+offset_right = 102.0
+offset_bottom = 39.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+text = "BTN6"
+flat = true
+
+[node name="walk_options" type="Control" parent="buttons"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="inventary_options" type="Control" parent="buttons"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="bar_probavilidad" type="Control" parent="."]
 layout_mode = 3
@@ -359,41 +628,113 @@ offset_bottom = 42.0
 position = Vector2(16.5, 25)
 shape = SubResource("RectangleShape2D_hq804")
 
-[node name="area_enemy" type="Node2D" parent="."]
+[node name="area_battle" type="Node2D" parent="."]
+
+[node name="area_enemy" type="Node2D" parent="area_battle"]
 position = Vector2(145, 32)
 
-[node name="fondo" type="Node2D" parent="area_enemy"]
+[node name="fondo" type="Node2D" parent="area_battle/area_enemy"]
 
-[node name="ColorRect" type="ColorRect" parent="area_enemy/fondo"]
+[node name="ColorRect" type="ColorRect" parent="area_battle/area_enemy/fondo"]
 offset_right = 788.0
 offset_bottom = 341.0
 
-[node name="ColorRect2" type="ColorRect" parent="area_enemy/fondo"]
+[node name="ColorRect2" type="ColorRect" parent="area_battle/area_enemy/fondo"]
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 782.0
 offset_bottom = 335.0
 color = Color(0.0431373, 0.0431373, 0.0431373, 1)
 
-[node name="Sprite2D" type="Sprite2D" parent="area_enemy/fondo"]
+[node name="Sprite2D" type="Sprite2D" parent="area_battle/area_enemy/fondo"]
 position = Vector2(19, 14)
 
-[node name="player" type="Node2D" parent="area_enemy"]
-position = Vector2(71, 244)
+[node name="enemy" type="Node2D" parent="area_battle/area_enemy"]
+position = Vector2(-219, 240)
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="area_enemy/player"]
+[node name="enemy_animated" type="AnimatedSprite2D" parent="area_battle/area_enemy/enemy"]
 
-[node name="Sprite2D" type="Sprite2D" parent="area_enemy/player"]
-position = Vector2(0, 25)
-texture = ExtResource("1_l7i40")
-
-[node name="enemy" type="Node2D" parent="area_enemy"]
-position = Vector2(71, 244)
-
-[node name="enemy_animated" type="AnimatedSprite2D" parent="area_enemy/enemy"]
-
-[node name="Sprite2D" type="Sprite2D" parent="area_enemy/enemy"]
+[node name="Sprite2D" type="Sprite2D" parent="area_battle/area_enemy/enemy"]
 position = Vector2(631, 24)
 texture = ExtResource("1_l7i40")
 
-[node name="armor_particle" type="AnimatedSprite2D" parent="area_enemy/enemy"]
+[node name="armor_particle" type="AnimatedSprite2D" parent="area_battle/area_enemy/enemy"]
+
+[node name="ps_enemy" type="Control" parent="area_battle"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 705.0
+offset_top = 64.0
+offset_right = 705.0
+offset_bottom = 64.0
+
+[node name="ColorRect" type="ColorRect" parent="area_battle/ps_enemy"]
+layout_mode = 0
+offset_right = 210.0
+offset_bottom = 23.0
+
+[node name="ColorRect" type="ColorRect" parent="area_battle/ps_enemy/ColorRect"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 209.0
+offset_bottom = 22.0
+color = Color(0.061416, 0.061416, 0.061416, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="area_battle/ps_enemy"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 209.0
+offset_bottom = 22.0
+color = Color(0.109804, 1, 0, 1)
+
+[node name="name_enemy" type="Label" parent="area_battle/ps_enemy"]
+layout_mode = 0
+offset_left = 5.0
+offset_top = -23.0
+offset_right = 108.0
+text = "DR.WILLIAMS"
+
+[node name="ps_text" type="Control" parent="area_battle/ps_enemy"]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ps_max" type="Label" parent="area_battle/ps_enemy/ps_text"]
+layout_mode = 0
+offset_left = 183.0
+offset_top = -22.0
+offset_right = 225.0
+offset_bottom = 1.0
+text = "20"
+
+[node name="ps_min" type="Label" parent="area_battle/ps_enemy/ps_text"]
+layout_mode = 0
+offset_left = 143.0
+offset_top = -22.0
+offset_right = 183.0
+offset_bottom = 1.0
+text = "20"
+
+[node name="ps_div" type="Label" parent="area_battle/ps_enemy/ps_text"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = -22.0
+offset_right = 210.0
+offset_bottom = 1.0
+text = "/"
+
+[connection signal="pressed" from="buttons/battle/battle_btn" to="." method="_on_battle_btn_pressed"]
+[connection signal="pressed" from="buttons/walk/walk_btn" to="." method="_on_walk_btn_pressed"]
+[connection signal="pressed" from="buttons/invntary/inventary_btn" to="." method="_on_inventary_btn_pressed"]
+[connection signal="body_entered" from="bar_probavilidad/zones/fallos/fallo_zone" to="." method="_on_fallo_zone_body_entered"]
+[connection signal="body_exited" from="bar_probavilidad/zones/fallos/fallo_zone" to="." method="_on_fallo_zone_body_exited"]
+[connection signal="body_entered" from="bar_probavilidad/zones/bajo/bajo_zone" to="." method="_on_bajo_zone_body_entered"]
+[connection signal="body_exited" from="bar_probavilidad/zones/bajo/bajo_zone" to="." method="_on_bajo_zone_body_exited"]
+[connection signal="body_entered" from="bar_probavilidad/zones/medio/medio_zone" to="." method="_on_medio_zone_body_entered"]
+[connection signal="body_exited" from="bar_probavilidad/zones/medio/medio_zone" to="." method="_on_medio_zone_body_exited"]
+[connection signal="body_entered" from="bar_probavilidad/zones/alto/alto_zone" to="." method="_on_alto_zone_body_entered"]
+[connection signal="body_exited" from="bar_probavilidad/zones/alto/alto_zone" to="." method="_on_alto_zone_body_exited"]
+[connection signal="body_exited" from="bar_probavilidad/zones/critico/critico_zone" to="." method="_on_critico_zone_body_exited"]
+[connection signal="body_shape_entered" from="bar_probavilidad/zones/critico/critico_zone" to="." method="_on_critico_zone_body_shape_entered"]

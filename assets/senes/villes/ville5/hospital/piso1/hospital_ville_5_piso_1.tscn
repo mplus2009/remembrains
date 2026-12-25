@@ -1,24 +1,52 @@
-[gd_scene load_steps=4 format=3 uid="uid://cn7htqggwmlbj"]
+[gd_scene load_steps=7 format=3 uid="uid://cn7htqggwmlbj"]
 
-[ext_resource type="PackedScene" uid="uid://bdr4yefrpxugb" path="res://assets/senes/villes/ville5/hospital/recepcion_hospital_ville_5.tscn" id="1_mfcg4"]
+[ext_resource type="PackedScene" uid="uid://bdr4yefrpxugb" path="res://assets/senes/villes/ville5/hospital/piso1/recepcion_hospital_ville_5.tscn" id="1_mfcg4"]
+[ext_resource type="Script" uid="uid://cqlqrecfbckqm" path="res://assets/scripts/ville/ville5/hospital/hospital_ville_5_interior.gd" id="1_qaa00"]
 [ext_resource type="PackedScene" uid="uid://cb2mkuijbaqpx" path="res://assets/senes/player/player.tscn" id="1_t11sn"]
 [ext_resource type="PackedScene" uid="uid://cmc4pmupsnj7e" path="res://assets/senes/villes/ville5/elevador_1_2.tscn" id="2_mc2ow"]
+[ext_resource type="PackedScene" uid="uid://q7aw5dld6fcj" path="res://assets/senes/villes/ville5/hospital/piso1/oficina_director_hospital_ville_5.tscn" id="3_mc2ow"]
+[ext_resource type="PackedScene" uid="uid://27o2xhpvn6xp" path="res://assets/senes/villes/ville5/hospital/piso1/pasillo_doctores_hospital_ville_5.tscn" id="5_6y6bg"]
 
 [node name="hospital_ville5_piso1" type="Node2D"]
+script = ExtResource("1_qaa00")
+
+[node name="backgroum" type="ColorRect" parent="."]
+offset_left = -3600.0
+offset_top = -1875.0
+offset_right = 2982.0
+offset_bottom = 2032.0
+color = Color(0.0620699, 0.06207, 0.0620699, 1)
 
 [node name="piso1" type="Node2D" parent="."]
 
 [node name="recepcion_hospital_ville_5" parent="piso1" instance=ExtResource("1_mfcg4")]
 position = Vector2(-553, -46)
 
+[node name="oficina_director_hospital_ville5" parent="piso1" instance=ExtResource("3_mc2ow")]
+position = Vector2(-1246, -197)
+
 [node name="elevador_1_2" parent="piso1" instance=ExtResource("2_mc2ow")]
-position = Vector2(-396, -351)
+position = Vector2(-297, -334)
 esena_next = "res://assets/senes/villes/ville5/hospital/hospital_ville_5_interior.tscn"
+
+[node name="ColorRect2" parent="piso1/elevador_1_2/suelo/pueras" index="1"]
+offset_left = 224.0
+offset_right = 308.0
 
 [node name="Area2D" parent="piso1/elevador_1_2/limits" index="1"]
 pos_h = "recepcion_hospital_ville_5"
 
-[node name="player" parent="." instance=ExtResource("1_t11sn")]
+[node name="pasillo_doctores_hospital_vlle5" parent="piso1" instance=ExtResource("5_6y6bg")]
+position = Vector2(-840, -685)
+
+[node name="player" type="Node2D" parent="."]
+
+[node name="player" parent="player" instance=ExtResource("1_t11sn")]
 position = Vector2(-6, 52)
+
+[node name="spawns" type="Node2D" parent="."]
+
+[node name="spwn-elevator-1_2" type="Marker2D" parent="spawns"]
+position = Vector2(149, 3)
 
 [editable path="piso1/elevador_1_2"]

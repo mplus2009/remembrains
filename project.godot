@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Autoload="*res://assets/scripts/autoloads/AUTOLOAD.gd"
 CambioEsena="*res://assets/scripts/autoloads/CAMBIO_ESENA.gd"
+Battles="*res://assets/scripts/autoloads/BATTLES.gd"
 
 [display]
 
@@ -30,6 +31,17 @@ window/stretch/aspect="ignore"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/simplenote/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://assets/lang/": "orange",
+"res://assets/scripts/": "gray",
+"res://assets/senes/": "yellow",
+"res://assets/sprites/": "red",
+"res://assets/tres/": "purple",
+"res://notes/": "blue"
+}
 
 [input]
 

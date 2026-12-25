@@ -26,6 +26,17 @@ var txt_text_accion
 var zone_dialogue
 var spawn ='spwn-bed'
 
+var joystick_direction: Vector2 = Vector2.ZERO
+
+
+
+
+
+
+
+##Por el momento esto no se va a utilizar#######
+"""
+
 var diccionario={
 	'capitulo' = 0,
 	'inventary' ={},
@@ -33,6 +44,7 @@ var diccionario={
 	'mision_list'={},
 	'player_moved'=false	
 }
+
 
 func save(dicc :):
 	var json_texto = JSON.stringify(dicc)
@@ -43,4 +55,4 @@ func save(dicc :):
 	archivo.close()
 	archivo = FileAccess.open("user://SAVE.json", FileAccess.READ)
 	print(archivo.get_as_text())
-	
+ """
