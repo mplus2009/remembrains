@@ -22,6 +22,15 @@ func transition_to_scene(path: String, dur: float = 0.4) -> void:
 	_active = true
 	_fit_to_screen()
 
+	# Resetear estado de diálogo al cambiar de escena.
+	Autoload.dialogue = false
+	Autoload.text_charlar = false
+	Autoload.text_accion = false
+	Autoload.dialogue_key_actual = ""
+	Autoload.dialogue_options = []
+	Autoload.text_dialogue = ""
+	Autoload.player_moved = true
+
 	var tw := create_tween()
 	tw.tween_property(_overlay, "color:a", 1.0, dur)
 	tw.tween_callback(func(): get_tree().change_scene_to_file(path))

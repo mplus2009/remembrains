@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=3 uid="uid://cb2mkuijbaqpx"]
+[gd_scene load_steps=24 format=3 uid="uid://cb2mkuijbaqpx"]
 
 [ext_resource type="Script" uid="uid://cpgsixws4ouqc" path="res://assets/scripts/player/player.gd" id="1_sul6x"]
 [ext_resource type="Texture2D" uid="uid://dhshdvrlkkitm" path="res://assets/sprites/pj/Sprite-0002-Sheet.png" id="2_rv6jh"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://bcptfegsxnpq7" path="res://assets/sprites/pj/Sprite-0004-Sheet.png" id="5_hxnwp"]
 [ext_resource type="PackedScene" uid="uid://ujoxgqv1xk7m" path="res://assets/senes/UI/ui_interface.tscn" id="6_x8in2"]
 [ext_resource type="PackedScene" uid="uid://mdetw405l3ou" path="res://assets/senes/UI/ui_dialogue.tscn" id="7_ytk6m"]
+[ext_resource type="PackedScene" uid="uid://ovsy7eb18lrm" path="res://assets/senes/UI/ui_options.tscn" id="8_hxnwp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sd7qg"]
 size = Vector2(16, 12.6667)
@@ -15,49 +16,49 @@ size = Vector2(16, 12.6667)
 atlas = ExtResource("2_rv6jh")
 region = Rect2(32, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ptsk4"]
-atlas = ExtResource("2_rv6jh")
-region = Rect2(0, 0, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_ewmbi"]
 atlas = ExtResource("2_rv6jh")
 region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ptsk4"]
+atlas = ExtResource("2_rv6jh")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7o0ei"]
 atlas = ExtResource("2_rv6jh")
 region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ptuaa"]
-atlas = ExtResource("3_x8in2")
-region = Rect2(0, 0, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_swxc3"]
 atlas = ExtResource("3_x8in2")
 region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ptuaa"]
+atlas = ExtResource("3_x8in2")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sxnt0"]
 atlas = ExtResource("3_x8in2")
 region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_swote"]
-atlas = ExtResource("4_ytk6m")
-region = Rect2(0, 0, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_psyen"]
 atlas = ExtResource("4_ytk6m")
 region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_swote"]
+atlas = ExtResource("4_ytk6m")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nwuvr"]
 atlas = ExtResource("4_ytk6m")
 region = Rect2(64, 0, 32, 32)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_hw42i"]
-atlas = ExtResource("5_hxnwp")
-region = Rect2(0, 0, 32, 32)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_1ga1k"]
 atlas = ExtResource("5_hxnwp")
 region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hw42i"]
+atlas = ExtResource("5_hxnwp")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8upv2"]
 atlas = ExtResource("5_hxnwp")
@@ -75,6 +76,9 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_ewmbi")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_ptsk4")
 }, {
 "duration": 1.0,
@@ -88,6 +92,9 @@ animations = [{
 "speed": 5.0
 }, {
 "frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_swxc3")
+}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ptuaa")
 }, {
@@ -103,6 +110,9 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_psyen")
+}, {
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_swote")
 }, {
 "duration": 1.0,
@@ -116,6 +126,9 @@ animations = [{
 "speed": 5.0
 }, {
 "frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ga1k")
+}, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_hw42i")
 }, {
@@ -132,6 +145,8 @@ animations = [{
 
 [node name="player" type="CharacterBody2D"]
 scale = Vector2(3, 3)
+collision_layer = 15
+collision_mask = 15
 script = ExtResource("1_sul6x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
@@ -140,13 +155,13 @@ shape = SubResource("RectangleShape2D_sd7qg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_qihul")
-animation = &"idle"
+animation = &"walk_down"
+frame_progress = 0.415578
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(0.333333, 6.66667)
 
 [node name="ui_interface" parent="Camera2D" instance=ExtResource("6_x8in2")]
-visible = false
 offset_left = -233.667
 offset_top = -209.667
 offset_right = -233.667
@@ -154,9 +169,14 @@ offset_bottom = -209.667
 pivot_offset = Vector2(70, 192.667)
 
 [node name="ui_dialogue" parent="Camera2D" instance=ExtResource("7_ytk6m")]
-visible = false
 offset_left = -169.333
 offset_top = -85.0
 offset_right = -169.333
 offset_bottom = -85.0
 scale = Vector2(0.3, 0.3)
+
+[node name="ui_options" parent="Camera2D" instance=ExtResource("8_hxnwp")]
+offset_left = -37.3333
+offset_top = -103.333
+offset_right = -37.3333
+offset_bottom = -103.333

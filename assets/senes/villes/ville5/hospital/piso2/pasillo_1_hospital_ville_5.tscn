@@ -1,7 +1,8 @@
-[gd_scene load_steps=4 format=4 uid="uid://bp14jtrbv75qs"]
+[gd_scene load_steps=5 format=4 uid="uid://bp14jtrbv75qs"]
 
 [ext_resource type="Script" uid="uid://bkyjtcrg4gyjg" path="res://assets/scripts/ville/ville5/hospital/interaccion.gd" id="1_kvmld"]
 [ext_resource type="TileSet" uid="uid://bgnqtq5qvletq" path="res://assets/tres/hospital/hospital_titles.tres" id="1_uafgn"]
+[ext_resource type="PackedScene" uid="uid://dyfmcm8qkapkq" path="res://assets/senes/player/npc.tscn" id="3_01eps"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_du2q0"]
 size = Vector2(104, 89)
@@ -176,7 +177,7 @@ pre_h = "pasillo_1_hospital_ville_5"
 pos_h = "habitacion_2_hospital_ville5"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="limits/doors/h_2"]
-position = Vector2(-234, 300)
+position = Vector2(-237, 318)
 shape = SubResource("RectangleShape2D_du2q0")
 
 [node name="h_4" type="Area2D" parent="limits/doors"]
@@ -210,6 +211,16 @@ pos_h = "elevador_1_2"
 position = Vector2(-354.5, 316.75)
 rotation = 1.5708
 shape = SubResource("RectangleShape2D_du2q0")
+
+[node name="npc" type="Node2D" parent="."]
+
+[node name="guardia" parent="npc" instance=ExtResource("3_01eps")]
+position = Vector2(-339, 206)
+_code_dialogue = "guardia_1"
+_code_dialogue_post = "BATALLA:guardia Pedro"
+_name = "guardia Pedro"
+_esena_actual = "pasillo_1_hospital_ville_5"
+_perseguir = true
 
 [connection signal="body_entered" from="limits/doors/h_player" to="limits/doors/h_player" method="_on_body_entered"]
 [connection signal="body_entered" from="limits/doors/h_1" to="limits/doors/h_1" method="_on_body_entered"]

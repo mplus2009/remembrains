@@ -1,0 +1,161 @@
+{
+	"Dr_ WIlliams_cap1_text1": {
+		"next": "Dr_ WIlliams_cap1_text2",
+		"pos": [
+			-60,
+			1340
+		],
+		"text": "Ohh , veo que ya despertaste"
+	},
+	"Dr_ WIlliams_cap1_text2": {
+		"next": "nodo_1",
+		"pos": [
+			460,
+			1480
+		],
+		"text": "pensaba ue no despertarias"
+	},
+	"guardia_1": {
+		"next": "guardia_2",
+		"pos": [
+			100,
+			100
+		],
+		"text": "Hola, viajero."
+	},
+	"guardia_2": {
+		"options": [
+			{
+				"next": "BATALLA:guardia Pedro",
+				"text": "Sí"
+			},
+			{
+				"next": "guardia_fin",
+				"text": "No"
+			},
+			{
+				"next": "guardia_fin",
+				"text": "No se"
+			}
+		],
+		"pos": [
+			740,
+			0
+		],
+		"text": "¿Quieres pelear conmigo?"
+	},
+	"guardia_fin": {
+		"next": "END",
+		"pos": [
+			1320,
+			340
+		],
+		"text": "Adiós, buen viaje."
+	},
+	"nodo_1": {
+		"next": "nodo_2",
+		"pos": [
+			960,
+			1380
+		],
+		"text": "Ahhh , que quien soy . Cierto , disculpa por la mala educacion. Soy el Dr. Williams , y estoy esncagado de que te recuperes."
+	},
+	"nodo_10": {
+		"next": "nodo_11",
+		"pos": [
+			3560,
+			2380
+		],
+		"text": "Bueno, te dejo debes reposar , y , no salgas de tu habitacion ,hasta que te recupees del todo .Oky"
+	},
+	"nodo_11": {
+		"next": "END",
+		"pos": [
+			4040,
+			2480
+		],
+		"text": "Nos vemos luego."
+	},
+	"nodo_2": {
+		"options": [
+			{
+				"next": "nodo_3",
+				"text": "Si"
+			},
+			{
+				"next": "nodo_7",
+				"text": "no"
+			}
+		],
+		"pos": [
+			1580,
+			1400
+		],
+		"text": "Por cierto recuerdas algo de lo que te sucedio?"
+	},
+	"nodo_3": {
+		"next": "nodo_4",
+		"pos": [
+			2160,
+			980
+		],
+		"text": "(le cuentas de que te acuerdas de Noa que no sabes quien es especificamente pero lo averiguaras)"
+	},
+	"nodo_4": {
+		"next": "nodo_5",
+		"pos": [
+			2640,
+			1380
+		],
+		"text": "Ohhh , bien , solo espero que te recuperes lomas rapido posible para que puedas saber que sucedio . peropor ahora debes descansar ..."
+	},
+	"nodo_5": {
+		"next": "nodo_6",
+		"pos": [
+			3220,
+			1400
+		],
+		"text": "Asi que descansa , y te inyectare esto para que te mejores....(murrmura algo)"
+	},
+	"nodo_6": {
+		"next": "SET:reinicio_dosis",
+		"pos": [
+			3700,
+			1420
+		],
+		"text": "(tus ajos se estan cansando ,  los parpados te pesan , y ......)"
+	},
+	"nodo_7": {
+		"options": [
+			{
+				"next": "nodo_3",
+				"text": "Creo que si me acuerdo"
+			},
+			{
+				"next": "nodo_8",
+				"text": "No recuerdo nada"
+			}
+		],
+		"pos": [
+			1920,
+			2160
+		],
+		"text": "Estas seguro?"
+	},
+	"nodo_8": {
+		"next": "nodo_9",
+		"pos": [
+			2560,
+			2060
+		],
+		"text": "Que pena ,aunque es normal por el accidente que tuviste . "
+	},
+	"nodo_9": {
+		"next": "nodo_10",
+		"pos": [
+			3120,
+			2020
+		],
+		"text": "Creo que fue aqui mismo , cerca de esta villa ."
+	}
+}

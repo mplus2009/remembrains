@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Autoload="*res://assets/scripts/autoloads/AUTOLOAD.gd"
 CambioEsena="*res://assets/scripts/autoloads/CAMBIO_ESENA.gd"
 Battles="*res://assets/scripts/autoloads/BATTLES.gd"
+_ITEMS="*res://assets/scripts/autoloads/ITEMS.gd"
 
 [display]
 
@@ -30,7 +31,7 @@ window/stretch/aspect="ignore"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/simplenote/plugin.cfg")
+enabled=PackedStringArray("res://addons/FiF-Studio_dialogues/plugin.cfg", "res://addons/simplenote/plugin.cfg")
 
 [file_customization]
 
@@ -42,6 +43,10 @@ folder_colors={
 "res://assets/tres/": "purple",
 "res://notes/": "blue"
 }
+
+[global_group]
+
+player=""
 
 [input]
 
@@ -91,7 +96,7 @@ ui_z={
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://assets/lang/UI.es.translation")
+locale/translations=PackedStringArray("res://assets/lang/UI.es.translation", "res://assets/lang/armors.es.translation")
 
 [rendering]
 

@@ -1,0 +1,439 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7lmsy4cmjayx"]
+
+[ext_resource type="Script" uid="uid://dsdnigy7s4ghv" path="res://assets/scripts/ui/ui_inventary.gd" id="1_po3u5"]
+
+[node name="ui_inventary" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_po3u5")
+
+[node name="back" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 636.0
+color = Color(0.166223, 0.166223, 0.166223, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 24.0
+offset_right = 1127.0
+offset_bottom = 611.0
+color = Color(0.198747, 0.198747, 0.198747, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 20.0
+offset_right = 1127.0
+offset_bottom = 66.0
+color = Color(0.369925, 0.369925, 0.369925, 1)
+
+[node name="ColorRect4" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 73.0
+offset_right = 330.0
+offset_bottom = 296.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect5" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 315.0
+offset_right = 331.0
+offset_bottom = 601.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect6" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 177.0
+offset_right = 875.0
+offset_bottom = 600.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect7" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 352.0
+offset_top = 74.0
+offset_right = 1127.0
+offset_bottom = 159.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect8" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 887.0
+offset_top = 181.0
+offset_right = 1117.0
+offset_bottom = 372.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect9" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 890.0
+offset_top = 387.0
+offset_right = 1117.0
+offset_bottom = 598.0
+color = Color(0.368627, 0.368627, 0.368627, 1)
+
+[node name="ColorRect10" type="ColorRect" parent="back"]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 319.0
+offset_right = 327.0
+offset_bottom = 359.0
+color = Color(0.520726, 0.520726, 0.520726, 1)
+
+[node name="Label" type="Label" parent="back"]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 11.0
+offset_right = 1134.0
+offset_bottom = 67.0
+theme_override_font_sizes/font_size = 40
+text = "inventary"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="secciones" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="selector" type="ColorRect" parent="secciones"]
+layout_mode = 0
+offset_left = 459.0
+offset_top = 77.0
+offset_right = 614.0
+offset_bottom = 155.0
+color = Color(1, 1, 0, 1)
+
+[node name="objects" type="Control" parent="secciones"]
+anchors_preset = 0
+offset_left = 64.0
+offset_top = 1.0
+offset_right = 104.0
+offset_bottom = 41.0
+
+[node name="ColorRect" type="ColorRect" parent="secciones/objects"]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 80.0
+offset_right = 545.0
+offset_bottom = 150.0
+color = Color(0.538299, 0.538299, 0.538299, 1)
+
+[node name="txt" type="Label" parent="secciones/objects"]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 101.0
+offset_right = 513.0
+offset_bottom = 124.0
+text = "OBJECTS"
+
+[node name="keys" type="Control" parent="secciones"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 228.0
+offset_top = 1.0
+offset_right = 268.0
+offset_bottom = 41.0
+
+[node name="ColorRect" type="ColorRect" parent="secciones/keys"]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 80.0
+offset_right = 545.0
+offset_bottom = 150.0
+color = Color(0.538299, 0.538299, 0.538299, 1)
+
+[node name="txt" type="Label" parent="secciones/keys"]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 101.0
+offset_right = 513.0
+offset_bottom = 124.0
+text = "KEYS"
+
+[node name="heart" type="Control" parent="secciones"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 395.0
+offset_top = 1.0
+offset_right = 435.0
+offset_bottom = 41.0
+
+[node name="ColorRect" type="ColorRect" parent="secciones/heart"]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 80.0
+offset_right = 545.0
+offset_bottom = 150.0
+color = Color(0.538299, 0.538299, 0.538299, 1)
+
+[node name="txt" type="Label" parent="secciones/heart"]
+layout_mode = 0
+offset_left = 441.0
+offset_top = 101.0
+offset_right = 513.0
+offset_bottom = 124.0
+text = "HEART"
+
+[node name="equipament" type="Control" parent="secciones"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 560.0
+offset_top = 1.0
+offset_right = 600.0
+offset_bottom = 41.0
+
+[node name="ColorRect" type="ColorRect" parent="secciones/equipament"]
+layout_mode = 0
+offset_left = 401.0
+offset_top = 80.0
+offset_right = 545.0
+offset_bottom = 150.0
+color = Color(0.538299, 0.538299, 0.538299, 1)
+
+[node name="txt" type="Label" parent="secciones/equipament"]
+layout_mode = 0
+offset_left = 423.0
+offset_top = 103.0
+offset_right = 528.0
+offset_bottom = 126.0
+text = "EQUIPAMENT"
+
+[node name="data_money_level" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="txt" type="RichTextLabel" parent="data_money_level"]
+layout_mode = 0
+offset_left = 890.0
+offset_top = 181.0
+offset_right = 1116.0
+offset_bottom = 350.0
+
+[node name="use_object" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="selector" type="ColorRect" parent="use_object"]
+layout_mode = 0
+offset_left = 903.0
+offset_top = 408.0
+offset_right = 1106.0
+offset_bottom = 442.0
+color = Color(1, 1, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="use_object"]
+layout_mode = 0
+offset_left = 898.0
+offset_top = 410.0
+offset_right = 1109.0
+offset_bottom = 577.0
+
+[node name="use" type="Control" parent="use_object/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="use_object/VBoxContainer/use"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -15.0
+offset_right = 100.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.221107, 0.221107, 0.221107, 1)
+
+[node name="Label" type="Label" parent="use_object/VBoxContainer/use/ColorRect"]
+layout_mode = 0
+offset_right = 219.0
+offset_bottom = 27.0
+text = "USE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TIRAR" type="Control" parent="use_object/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="use_object/VBoxContainer/TIRAR"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -15.0
+offset_right = 100.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.221107, 0.221107, 0.221107, 1)
+
+[node name="Label" type="Label" parent="use_object/VBoxContainer/TIRAR/ColorRect"]
+layout_mode = 0
+offset_right = 219.0
+offset_bottom = 27.0
+text = "TIRAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EQUIPAR" type="Control" parent="use_object/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="use_object/VBoxContainer/EQUIPAR"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -15.0
+offset_right = 100.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.221107, 0.221107, 0.221107, 1)
+
+[node name="Label" type="Label" parent="use_object/VBoxContainer/EQUIPAR/ColorRect"]
+layout_mode = 0
+offset_right = 219.0
+offset_bottom = 27.0
+text = "EQUIPAR
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ATRAS" type="Control" parent="use_object/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="use_object/VBoxContainer/ATRAS"]
+custom_minimum_size = Vector2(200, 30)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -15.0
+offset_right = 100.0
+offset_bottom = 15.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.221107, 0.221107, 0.221107, 1)
+
+[node name="Label" type="Label" parent="use_object/VBoxContainer/ATRAS/ColorRect"]
+layout_mode = 0
+offset_right = 219.0
+offset_bottom = 27.0
+text = "ATRAS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="data" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="data"]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 325.0
+offset_right = 205.0
+offset_bottom = 348.0
+text = "DATA"
+
+[node name="text_data" type="RichTextLabel" parent="data"]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 372.0
+offset_right = 322.0
+offset_bottom = 584.0
+
+[node name="image" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="image"]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 72.0
+offset_right = 327.0
+offset_bottom = 296.0
+
+[node name="name" type="Label" parent="image/VBoxContainer"]
+layout_mode = 2
+text = "NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="image/VBoxContainer"]
+position = Vector2(150, 113)
+
+[node name="contain_object" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="selector" type="ColorRect" parent="contain_object"]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 183.0
+offset_right = 871.0
+offset_bottom = 222.0
+color = Color(1, 1, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="contain_object"]
+layout_mode = 0
+offset_left = 358.0
+offset_top = 191.0
+offset_right = 867.0
+offset_bottom = 594.0
+
+[node name="Control" type="Control" parent="contain_object/VBoxContainer"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="contain_object/VBoxContainer/Control"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+offset_top = -4.0
+offset_right = 509.0
+offset_bottom = -4.0
+color = Color(0.290144, 0.290144, 0.290144, 1)
+
+[node name="obj_1" type="Label" parent="contain_object/VBoxContainer/Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "OBJ1"
+vertical_alignment = 1

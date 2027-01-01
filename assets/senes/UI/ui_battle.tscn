@@ -17,6 +17,7 @@ size = Vector2(10, 32)
 size = Vector2(5, 34)
 
 [node name="ui_battle" type="Control"]
+auto_translate_mode = 1
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_tj0ey")
@@ -38,14 +39,14 @@ offset_bottom = 40.0
 [node name="ColorRect" type="ColorRect" parent="dialogue"]
 layout_mode = 0
 offset_left = 135.0
-offset_top = 448.0
+offset_top = 412.0
 offset_right = 949.0
 offset_bottom = 635.0
 
 [node name="ColorRect2" type="ColorRect" parent="dialogue"]
 layout_mode = 0
 offset_left = 138.0
-offset_top = 452.0
+offset_top = 417.0
 offset_right = 946.0
 offset_bottom = 631.0
 color = Color(0.0934901, 0.106185, 0.131578, 1)
@@ -53,19 +54,21 @@ color = Color(0.0934901, 0.106185, 0.131578, 1)
 [node name="ColorRect3" type="ColorRect" parent="dialogue"]
 layout_mode = 0
 offset_left = 148.0
-offset_top = 462.0
-offset_right = 935.0
+offset_top = 424.0
+offset_right = 939.0
 offset_bottom = 620.0
 color = Color(0.217697, 0.217697, 0.217697, 1)
 
 [node name="dialogue_txt" type="RichTextLabel" parent="dialogue"]
 layout_mode = 0
 offset_left = 146.0
-offset_top = 464.0
+offset_top = 427.0
 offset_right = 934.0
-offset_bottom = 616.0
-theme_override_font_sizes/normal_font_size = 25
+offset_bottom = 620.0
+theme_override_font_sizes/normal_font_size = 19
+bbcode_enabled = true
 text = "El doctor Williams te a atrapado"
+scroll_active = false
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(571, 328)
@@ -118,28 +121,28 @@ button_group = ExtResource("2_hq804")
 text = "BATTLE"
 flat = true
 
-[node name="walk" type="Control" parent="buttons"]
+[node name="scape" type="Control" parent="buttons"]
 layout_mode = 3
 anchors_preset = 0
-offset_top = 104.0
+offset_top = 208.0
 offset_right = 40.0
-offset_bottom = 144.0
+offset_bottom = 248.0
 
-[node name="ColorRect" type="ColorRect" parent="buttons/walk"]
+[node name="ColorRect" type="ColorRect" parent="buttons/scape"]
 layout_mode = 0
 offset_left = -2.0
 offset_top = 53.0
 offset_right = 175.0
 offset_bottom = 117.0
 
-[node name="ColorRect2" type="ColorRect" parent="buttons/walk"]
+[node name="ColorRect2" type="ColorRect" parent="buttons/scape"]
 layout_mode = 0
 offset_top = 55.0
 offset_right = 175.0
 offset_bottom = 115.0
 color = Color(0.197662, 0.197662, 0.197662, 1)
 
-[node name="walk_btn" type="Button" parent="buttons/walk"]
+[node name="scape_btn" type="Button" parent="buttons/scape"]
 layout_mode = 0
 offset_left = 2.0
 offset_top = 57.0
@@ -149,15 +152,15 @@ toggle_mode = true
 button_mask = 0
 keep_pressed_outside = true
 button_group = ExtResource("2_hq804")
-text = "WALK"
+text = "scape"
 flat = true
 
 [node name="invntary" type="Control" parent="buttons"]
 layout_mode = 3
 anchors_preset = 0
-offset_top = 208.0
+offset_top = 103.0
 offset_right = 40.0
-offset_bottom = 248.0
+offset_bottom = 143.0
 
 [node name="ColorRect" type="ColorRect" parent="buttons/invntary"]
 layout_mode = 0
@@ -226,7 +229,7 @@ layout_mode = 0
 offset_right = 102.0
 offset_bottom = 44.0
 text = "BATTLE"
-horizontal_alignment = 2
+horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="buttons" type="Control" parent="buttons/battle_options"]
@@ -236,7 +239,17 @@ offset_top = 51.0
 offset_right = 116.0
 offset_bottom = 319.0
 
+[node name="cursor_battle" type="ColorRect" parent="buttons/battle_options/buttons"]
+visible = false
+layout_mode = 0
+offset_left = -11.0
+offset_top = 249.0
+offset_right = 105.0
+offset_bottom = 285.0
+color = Color(1, 1, 0, 1)
+
 [node name="group_battle_btn1" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -256,6 +269,7 @@ offset_bottom = 39.0
 color = Color(0.176655, 0.176655, 0.176655, 1)
 
 [node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn1"]
+auto_translate_mode = 1
 layout_mode = 0
 offset_left = 1.0
 offset_top = 8.0
@@ -266,6 +280,7 @@ text = "BTN1"
 flat = true
 
 [node name="group_battle_btn2" type="Control" parent="buttons/battle_options/buttons"]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_top = 48.0
@@ -318,7 +333,7 @@ offset_right = 102.0
 offset_bottom = 39.0
 color = Color(0.176655, 0.176655, 0.176655, 1)
 
-[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn3"]
+[node name="battle_btn3" type="Button" parent="buttons/battle_options/buttons/group_battle_btn3"]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 8.0
@@ -350,7 +365,7 @@ offset_right = 102.0
 offset_bottom = 39.0
 color = Color(0.176655, 0.176655, 0.176655, 1)
 
-[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn4"]
+[node name="battle_btn4" type="Button" parent="buttons/battle_options/buttons/group_battle_btn4"]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 8.0
@@ -382,7 +397,7 @@ offset_right = 102.0
 offset_bottom = 39.0
 color = Color(0.176655, 0.176655, 0.176655, 1)
 
-[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn5"]
+[node name="battle_btn5" type="Button" parent="buttons/battle_options/buttons/group_battle_btn5"]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 8.0
@@ -414,7 +429,7 @@ offset_right = 102.0
 offset_bottom = 39.0
 color = Color(0.176655, 0.176655, 0.176655, 1)
 
-[node name="battle_btn1" type="Button" parent="buttons/battle_options/buttons/group_battle_btn6"]
+[node name="battle_btn6" type="Button" parent="buttons/battle_options/buttons/group_battle_btn6"]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 8.0
@@ -628,6 +643,9 @@ offset_bottom = 42.0
 position = Vector2(16.5, 25)
 shape = SubResource("RectangleShape2D_hq804")
 
+[node name="limit_bar" type="Marker2D" parent="bar_probavilidad"]
+position = Vector2(762, 27)
+
 [node name="area_battle" type="Node2D" parent="."]
 
 [node name="area_enemy" type="Node2D" parent="area_battle"]
@@ -650,15 +668,16 @@ color = Color(0.0431373, 0.0431373, 0.0431373, 1)
 position = Vector2(19, 14)
 
 [node name="enemy" type="Node2D" parent="area_battle/area_enemy"]
-position = Vector2(-219, 240)
+position = Vector2(412, 263)
 
 [node name="enemy_animated" type="AnimatedSprite2D" parent="area_battle/area_enemy/enemy"]
 
 [node name="Sprite2D" type="Sprite2D" parent="area_battle/area_enemy/enemy"]
-position = Vector2(631, 24)
+position = Vector2(18, -2)
 texture = ExtResource("1_l7i40")
 
 [node name="armor_particle" type="AnimatedSprite2D" parent="area_battle/area_enemy/enemy"]
+position = Vector2(2, -21)
 
 [node name="ps_enemy" type="Control" parent="area_battle"]
 layout_mode = 3
@@ -681,7 +700,7 @@ offset_right = 209.0
 offset_bottom = 22.0
 color = Color(0.061416, 0.061416, 0.061416, 1)
 
-[node name="ColorRect3" type="ColorRect" parent="area_battle/ps_enemy"]
+[node name="liquid" type="ColorRect" parent="area_battle/ps_enemy"]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 1.0
@@ -725,8 +744,79 @@ offset_right = 210.0
 offset_bottom = 1.0
 text = "/"
 
+[node name="ps_player" type="Control" parent="area_battle"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 162.0
+offset_top = 62.0
+offset_right = 162.0
+offset_bottom = 62.0
+
+[node name="ColorRect" type="ColorRect" parent="area_battle/ps_player"]
+layout_mode = 0
+offset_right = 210.0
+offset_bottom = 23.0
+
+[node name="ColorRect" type="ColorRect" parent="area_battle/ps_player/ColorRect"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 209.0
+offset_bottom = 22.0
+color = Color(0.061416, 0.061416, 0.061416, 1)
+
+[node name="liquid" type="ColorRect" parent="area_battle/ps_player"]
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 209.0
+offset_bottom = 22.0
+color = Color(0.109804, 1, 0, 1)
+
+[node name="ps_text" type="Control" parent="area_battle/ps_player"]
+anchors_preset = 0
+offset_left = -75.0
+offset_top = -1.0
+offset_right = -35.0
+offset_bottom = 39.0
+
+[node name="ps_max" type="Label" parent="area_battle/ps_player/ps_text"]
+layout_mode = 0
+offset_left = 183.0
+offset_top = -22.0
+offset_right = 225.0
+offset_bottom = 1.0
+text = "20"
+
+[node name="ps_min" type="Label" parent="area_battle/ps_player/ps_text"]
+layout_mode = 0
+offset_left = 143.0
+offset_top = -22.0
+offset_right = 183.0
+offset_bottom = 1.0
+text = "20"
+
+[node name="ps_div" type="Label" parent="area_battle/ps_player/ps_text"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = -22.0
+offset_right = 210.0
+offset_bottom = 1.0
+text = "/"
+
+[node name="block" type="ColorRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = -30.0
+offset_top = -49.0
+offset_right = 1186.0
+offset_bottom = 738.0
+color = Color(1, 1, 1, 0)
+
+[node name="Timer" type="Timer" parent="."]
+
 [connection signal="pressed" from="buttons/battle/battle_btn" to="." method="_on_battle_btn_pressed"]
-[connection signal="pressed" from="buttons/walk/walk_btn" to="." method="_on_walk_btn_pressed"]
+[connection signal="pressed" from="buttons/scape/scape_btn" to="." method="_on_walk_btn_pressed"]
 [connection signal="pressed" from="buttons/invntary/inventary_btn" to="." method="_on_inventary_btn_pressed"]
 [connection signal="body_entered" from="bar_probavilidad/zones/fallos/fallo_zone" to="." method="_on_fallo_zone_body_entered"]
 [connection signal="body_exited" from="bar_probavilidad/zones/fallos/fallo_zone" to="." method="_on_fallo_zone_body_exited"]
@@ -736,5 +826,5 @@ text = "/"
 [connection signal="body_exited" from="bar_probavilidad/zones/medio/medio_zone" to="." method="_on_medio_zone_body_exited"]
 [connection signal="body_entered" from="bar_probavilidad/zones/alto/alto_zone" to="." method="_on_alto_zone_body_entered"]
 [connection signal="body_exited" from="bar_probavilidad/zones/alto/alto_zone" to="." method="_on_alto_zone_body_exited"]
+[connection signal="body_entered" from="bar_probavilidad/zones/critico/critico_zone" to="." method="_on_critico_zone_body_entered"]
 [connection signal="body_exited" from="bar_probavilidad/zones/critico/critico_zone" to="." method="_on_critico_zone_body_exited"]
-[connection signal="body_shape_entered" from="bar_probavilidad/zones/critico/critico_zone" to="." method="_on_critico_zone_body_shape_entered"]

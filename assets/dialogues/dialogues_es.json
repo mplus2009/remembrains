@@ -1,0 +1,26 @@
+{
+	"guardia_1": {
+		"next": "END",
+		"pos": [
+			480,
+			100
+		],
+		"text": "hola, viajero"
+	},
+	"nodo_3": {
+		"next": "END",
+		"pos": [
+			1520,
+			580
+		],
+		"text": "que bueno"
+	},
+	"nodo_4": {
+		"next": "END",
+		"pos": [
+			1560,
+			1060
+		],
+		"text": "que mal"
+	}
+}

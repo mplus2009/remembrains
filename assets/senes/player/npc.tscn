@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3 uid="uid://dyfmcm8qkapkq"]
+
+[ext_resource type="Script" uid="uid://dt80iflgmjpn0" path="res://assets/scripts/player/npc.gd" id="1_22msj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bf8bg"]
+size = Vector2(79, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ayi5"]
+size = Vector2(844, 943)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_22msj"]
+size = Vector2(79, 80)
+
+[node name="npc" type="Node2D"]
+script = ExtResource("1_22msj")
+
+[node name="cuerpo" type="CharacterBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cuerpo"]
+position = Vector2(19.5, 21)
+shape = SubResource("RectangleShape2D_bf8bg")
+
+[node name="Sprite2D" type="Sprite2D" parent="cuerpo"]
+
+[node name="ColorRect" type="ColorRect" parent="cuerpo"]
+offset_left = -13.0
+offset_top = -12.0
+offset_right = 51.0
+offset_bottom = 52.0
+color = Color(1, 0, 1, 1)
+
+[node name="area_visibility" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="area_visibility"]
+position = Vector2(26, 32.5)
+shape = SubResource("RectangleShape2D_5ayi5")
+
+[node name="ineract" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ineract"]
+position = Vector2(19.5, 19)
+shape = SubResource("RectangleShape2D_22msj")
+
+[connection signal="body_entered" from="ineract" to="." method="_on_ineract_body_entered"]
+[connection signal="body_exited" from="ineract" to="." method="_on_ineract_body_exited"]

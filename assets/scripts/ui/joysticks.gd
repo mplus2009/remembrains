@@ -1,6 +1,5 @@
 extends Control
 
-# Direcciones activas (por si el dedo toca dos áreas a la vez)
 var _activas := {
 	"up": false,
 	"down": false,
@@ -9,8 +8,7 @@ var _activas := {
 }
 
 func _ready() -> void:
-	#Conecta también los body_exited para saber cuándo se suelta
-	$direcciones/up .body_exited.connect(_on_up_body_exited)
+	$direcciones/up.body_exited.connect(_on_up_body_exited)
 	$direcciones/down.body_exited.connect(_on_down_body_exited)
 	$direcciones/left.body_exited.connect(_on_left_body_exited)
 	$direcciones/rigth.body_exited.connect(_on_rigth_body_exited)
@@ -57,8 +55,6 @@ func _actualizar_direccion() -> void:
 		dir += Vector2.LEFT
 	if _activas["right"]:
 		dir += Vector2.RIGHT
-	# Como solo hay 4 direcciones, si hay dos activas priorizamos horizontal
-	# (igual que hace tu player con _solo_cuatro_direcciones)
 	if dir != Vector2.ZERO:
 		if absf(dir.x) >= absf(dir.y):
 			dir = Vector2(signf(dir.x), 0.0)

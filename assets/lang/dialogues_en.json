@@ -1,0 +1,25 @@
+{
+	"guardia_1": {
+		"text": "Hello, traveler.",
+		"next": "guardia_2",
+		"pos": [100, 100]
+	},
+	"guardia_2": {
+		"text": "Do you want to fight me?",
+		"options": [
+			{ "text": "Yes", "next": "BATALLA:guardia Pedro" },
+			{ "text": "No", "next": "guardia_fin" }
+		],
+		"pos": [460, 100]
+	},
+	"guardia_fin": {
+		"text": "Goodbye, safe travels.",
+		"next": "END",
+		"pos": [820, 100]
+	},
+	"guardia_derrotado_1": {
+		"text": "You beat me... go in peace.",
+		"next": "END",
+		"pos": [100, 420]
+	}
+}
